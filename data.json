@@ -1,10 +1,10 @@
 {
  "bentuk": 6,
- "revision": 6438,
+ "revision": 6457,
  "data": {
-  "hari": "Sabtu",
-  "tanggal": "28-11-2026",
-  "jam": "23.47"
+  "hari": "Minggu",
+  "tanggal": "29-11-2026",
+  "jam": "06.42"
  },
  "basis": {
   "kategori": [
@@ -96,8 +96,8 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 968,
-     "baris_indeks": 1596
+     "terunggah": 970,
+     "baris_indeks": 1604
     },
     "ssot_risiko": {
      "berkas": "SSOT_G02_PERJADIN_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
@@ -141,7 +141,7 @@
      "TINGGI": 3,
      "SEDANG": 20,
      "RENDAH": 1,
-     "PERLU_VERIFIKASI": 10
+     "PERLU_VERIFIKASI": 11
     }
    },
    {
@@ -923,18 +923,18 @@
     "ket_waktu": null
    },
    "tenggat_berikut": {
-    "tanggal": "2026-11-28",
-    "hari": 0,
-    "label": "Mulai Validasi dan perbaikan"
+    "tanggal": "2026-12-08",
+    "hari": 9,
+    "label": "Mulai Sinkronisasi ke GDrive BPK"
    },
    "gap": {
     "TINGGI": 20,
     "SEDANG": 75,
     "RENDAH": 4,
-    "PERLU_VERIFIKASI": 33
+    "PERLU_VERIFIKASI": 34
    },
    "dokumen": {
-    "terunggah": 3310,
+    "terunggah": 3312,
     "kamar_berisi": 14,
     "total_kategori": 15,
     "dibaca_dari_drive": true
@@ -945,7 +945,7 @@
     "TINGGI": 20,
     "SEDANG": 75,
     "RENDAH": 4,
-    "PERLU_VERIFIKASI": 33
+    "PERLU_VERIFIKASI": 34
    },
    "per_kategori": {
     "G08": {
@@ -1012,7 +1012,7 @@
      "TINGGI": 3,
      "SEDANG": 20,
      "RENDAH": 1,
-     "PERLU_VERIFIKASI": 10
+     "PERLU_VERIFIKASI": 11
     },
     "G12": {
      "TINGGI": 0,
