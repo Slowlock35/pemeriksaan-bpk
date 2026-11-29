@@ -1,10 +1,10 @@
 {
  "bentuk": 6,
- "revision": 6512,
+ "revision": 6534,
  "data": {
   "hari": "Minggu",
   "tanggal": "29-11-2026",
-  "jam": "09.04"
+  "jam": "10.08"
  },
  "basis": {
   "kategori": [
@@ -82,8 +82,8 @@
     },
     "tenggat": "2026-11-27",
     "gap": {
-     "TINGGI": 5,
-     "SEDANG": 4,
+     "TINGGI": 4,
+     "SEDANG": 5,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 0
     }
@@ -739,7 +739,7 @@
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 5,
-     "SEDANG": 12,
+     "SEDANG": 13,
      "RENDAH": 2,
      "PERLU_VERIFIKASI": 3
     }
@@ -928,8 +928,8 @@
     "label": "Mulai Sinkronisasi ke GDrive BPK"
    },
    "gap": {
-    "TINGGI": 21,
-    "SEDANG": 77,
+    "TINGGI": 20,
+    "SEDANG": 79,
     "RENDAH": 4,
     "PERLU_VERIFIKASI": 36
    },
@@ -942,8 +942,8 @@
   },
   "gap": {
    "total": {
-    "TINGGI": 21,
-    "SEDANG": 77,
+    "TINGGI": 20,
+    "SEDANG": 79,
     "RENDAH": 4,
     "PERLU_VERIFIKASI": 36
    },
@@ -998,7 +998,7 @@
     },
     "G11": {
      "TINGGI": 5,
-     "SEDANG": 12,
+     "SEDANG": 13,
      "RENDAH": 2,
      "PERLU_VERIFIKASI": 3
     },
@@ -1027,8 +1027,8 @@
      "PERLU_VERIFIKASI": 0
     },
     "G01": {
-     "TINGGI": 5,
-     "SEDANG": 4,
+     "TINGGI": 4,
+     "SEDANG": 5,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 0
     },
