@@ -1,10 +1,10 @@
 {
  "bentuk": 6,
- "revision": 6484,
+ "revision": 6512,
  "data": {
   "hari": "Minggu",
   "tanggal": "29-11-2026",
-  "jam": "08.40"
+  "jam": "09.04"
  },
  "basis": {
   "kategori": [
@@ -152,7 +152,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 89,
+     "terunggah": 91,
      "baris_indeks": 188
     },
     "ssot_risiko": {
@@ -227,7 +227,7 @@
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 5,
-     "SEDANG": 7,
+     "SEDANG": 8,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 0
     }
@@ -341,7 +341,7 @@
      "TINGGI": 0,
      "SEDANG": 1,
      "RENDAH": 0,
-     "PERLU_VERIFIKASI": 1
+     "PERLU_VERIFIKASI": 2
     }
    },
    {
@@ -359,7 +359,7 @@
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 0,
-     "SEDANG": 5,
+     "SEDANG": 6,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 2
     }
@@ -929,12 +929,12 @@
    },
    "gap": {
     "TINGGI": 21,
-    "SEDANG": 75,
+    "SEDANG": 77,
     "RENDAH": 4,
-    "PERLU_VERIFIKASI": 35
+    "PERLU_VERIFIKASI": 36
    },
    "dokumen": {
-    "terunggah": 3315,
+    "terunggah": 3317,
     "kamar_berisi": 14,
     "total_kategori": 15,
     "dibaca_dari_drive": true
@@ -943,9 +943,9 @@
   "gap": {
    "total": {
     "TINGGI": 21,
-    "SEDANG": 75,
+    "SEDANG": 77,
     "RENDAH": 4,
-    "PERLU_VERIFIKASI": 35
+    "PERLU_VERIFIKASI": 36
    },
    "per_kategori": {
     "G08": {
@@ -956,7 +956,7 @@
     },
     "G06": {
      "TINGGI": 0,
-     "SEDANG": 5,
+     "SEDANG": 6,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 2
     },
@@ -982,13 +982,7 @@
      "TINGGI": 0,
      "SEDANG": 1,
      "RENDAH": 0,
-     "PERLU_VERIFIKASI": 1
-    },
-    "G14": {
-     "TINGGI": 0,
-     "SEDANG": 4,
-     "RENDAH": 0,
-     "PERLU_VERIFIKASI": 1
+     "PERLU_VERIFIKASI": 2
     },
     "G15": {
      "TINGGI": 0,
@@ -1014,6 +1008,12 @@
      "RENDAH": 1,
      "PERLU_VERIFIKASI": 11
     },
+    "G14": {
+     "TINGGI": 0,
+     "SEDANG": 4,
+     "RENDAH": 0,
+     "PERLU_VERIFIKASI": 1
+    },
     "G12": {
      "TINGGI": 0,
      "SEDANG": 2,
@@ -1022,7 +1022,7 @@
     },
     "G03": {
      "TINGGI": 5,
-     "SEDANG": 7,
+     "SEDANG": 8,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 0
     },
