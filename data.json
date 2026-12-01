@@ -1,10 +1,10 @@
 {
  "bentuk": 6,
- "revision": 7524,
+ "revision": 7570,
  "data": {
   "hari": "Selasa",
   "tanggal": "01-12-2026",
-  "jam": "08.58"
+  "jam": "10.17"
  },
  "basis": {
   "kategori": [
@@ -16,15 +16,15 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 57,
-     "baris_indeks": 163
+     "terunggah": 59,
+     "baris_indeks": 165
     },
     "ssot_risiko": {
      "berkas": "SSOT_G01_PEMELIHARAAN_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
      "baris": [
       [
        "ITEM FA · item terpakai per cut-off FA Detail",
-       17,
+       16,
        0,
        0,
        0,
@@ -34,25 +34,25 @@
        "SPJ · lingkup G01",
        0,
        0,
-       164,
+       166,
        0,
-       164
+       166
       ],
       [
        "PAKET KONTRAK · format referensi BPK",
-       1,
+       0,
        0,
        7,
        1,
-       9
+       8
       ],
       [
        "KEADAAN ITEM · BELUM ADA SPJ TERHUBUNG",
-       13,
+       12,
        0,
        0,
        0,
-       13
+       12
       ],
       [
        "KEADAAN ITEM · LAMPIRAN BELUM ADA",
@@ -68,7 +68,7 @@
        0,
        0,
        0,
-       0
+       1
       ],
       [
        "KEADAAN ITEM · TIDAK TERPAKAI",
@@ -96,7 +96,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 996,
+     "terunggah": 997,
      "baris_indeks": 1634
     },
     "ssot_risiko": {
@@ -152,7 +152,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 120,
+     "terunggah": 163,
      "baris_indeks": 187
     },
     "ssot_risiko": {
@@ -792,7 +792,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 228,
+     "terunggah": 230,
      "baris_indeks": 862
     },
     "ssot_risiko": {
@@ -934,7 +934,7 @@
     "PERLU_VERIFIKASI": 39
    },
    "dokumen": {
-    "terunggah": 3660,
+    "terunggah": 3708,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
