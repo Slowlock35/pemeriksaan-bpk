@@ -14,7 +14,8 @@ Halaman.daftar({
 
     var kartu = H.el("div", "kartu kartu--lebar");
     var kalimat = (buka.butir || 0) + " butir permintaan dokumen BPK pada berkas navigasi tim pemeriksa; " +
-      (buka.dengan_dokumen || 0) + " butir dokumennya sudah tersalin ke folder BPK (" + (buka.berkas || 0) + " berkas)";
+      (buka.dengan_dokumen || 0) + " butir dokumennya sudah tersalin ke folder BPK (" + (buka.berkas || 0) + " berkas); " +
+      "progres pemenuhan " + (buka.progres_rata || 0) + "%";
     if (buka.belum_diputuskan) kalimat += "; penanggung jawab " + buka.belum_diputuskan + " butir belum diputuskan";
     kalimat += ".";
     kartu.appendChild(H.el("div", "bilah-hint", kalimat));
@@ -28,7 +29,7 @@ Halaman.daftar({
     var t = H.el("table", "tabel");
     t.appendChild(H.el("caption", "visually-hidden", "Butir permintaan dokumen BPK, penanggung jawab, anggota, dan keadaan penyalinan"));
     var hr = H.el("tr");
-    ["No", "Bagian", "Nama butir", "Kamar kerja", "Penanggung jawab", "Anggota", "Keadaan"].forEach(function (h) {
+    ["No", "Bagian", "Nama butir", "Kamar kerja", "Penanggung jawab", "Anggota", "Progres", "Keadaan"].forEach(function (h) {
       var th = H.el("th", null, h);
       th.scope = "col";
       hr.appendChild(th);
@@ -53,6 +54,10 @@ Halaman.daftar({
       }
       tr.appendChild(H.sel(pj, "", "Penanggung jawab"));
       tr.appendChild(H.sel(H.el("td", null, b.anggota || "-"), "", "Anggota"));
+      var prog = H.el("td");
+      prog.appendChild(H.el("div", null, (b.progres || 0) + "%"));
+      prog.appendChild(H.el("div", "bilah-hint", b.tahap || ""));
+      tr.appendChild(H.sel(prog, "", "Progres"));
       tr.appendChild(H.sel(H.el("td", null, b.terkirim ? "sudah tersalin ke folder BPK (" + b.terkirim + " berkas)" : "belum tersalin ke folder BPK"), "", "Keadaan"));
       badan.appendChild(tr);
     });
