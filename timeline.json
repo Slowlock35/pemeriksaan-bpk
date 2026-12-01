@@ -1,6 +1,6 @@
 {
  "bentuk": 6,
- "revision": 7636,
+ "revision": 7659,
  "fase": [
   {
    "no": 1,
@@ -23,40 +23,20 @@
    "ket_waktu": null
   },
   {
-   "no": 2,
-   "nama": "Validasi dan perbaikan",
-   "uraian": "\"Wag terpisah: bahwa mulai besok - adalah fase dua, validasi dan pre audit - eskalasi via person terhadap temuan preaudti - upload dan perbaikan data tetap masih bisa namun fokus pengawalan ada pre aduti atau temuan audit internal - apa yang di pre audit? Kesesuaian dokumen dan daftar, simulasi audit, Gap sudah mengakomodir resiko temuan administrasi - cut off realisasi 30 November sesuai fa detail",
-   "ket": "Silahkan nada audit dlu dan eskalasi ini sama untuk semua sesi, dan prioritas drop points adalah perjadin maka perjadin harus dipercepat baik upload SPJ di share point liat dan update dan validasi - pre audit akan mengakomodir simulasi nilai temuan potensi tgr\". PENERAPAN (tafsir KOORD atas ejaan: 'share point liat' = daftar SharePoint; 'nada audit dlu' = mulai audit dulu/pra audit; 'TGR' = Tidak Dapat Dipertanggungjawabkan — pemilik dapat mengoreksi): brief yang sama ke seluruh 15 sesi; pra audit = kesesuaian dokumen dan daftar + simulasi audit + gap fase 2; eskalasi via person oleh KOORD; G02 dipercepat; alur SSOT perjadin 'deteksi perubahan sebelum update/sinkron' (AGENTS.md 7a); pengumuman WAG dua pesan terpisah menunggu persetujuan pemilik.",
-   "mulai": "2026-11-28",
-   "selesai": null,
-   "status": "berjalan",
-   "ket_waktu": null
-  },
-  {
-   "no": 2,
-   "nama": "Validasi dan perbaikan",
-   "uraian": "pra audit SK dan SOP - kesesuaian dokumen dan daftar (nama pejabat/tim pada SK vs register; masa berlaku; SOP tiap unit), simulasi audit, gap fase 2; mulai setelah ronde pagi KOORD 06",
-   "ket": "00",
-   "mulai": "2026-11-28",
-   "selesai": null,
-   "status": "berjalan",
-   "ket_waktu": null
-  },
-  {
    "no": 3,
    "nama": "Sinkronisasi ke GDrive BPK",
-   "uraian": "drop point BKHIT - SULUT; surat BPK 178/A - dokumen bertahap paling lambat 4 Desember 2026) - 1 sampai 4 Desember 2026: form perjadin satu lembar + berkas bukti SPJ (struktur SPJ/KH, KI, KT, Umum, SP2D, KLAIM), dokumen PERMINDOK per butir, berkas navigasi diisi KOORD (satu pintu)",
-   "ket": "Sebelumnya tercatat 'minggu ke-2 Desember; dokumen resmi belum dilihat' - diperbarui 1 Desember 2026 setelah surat resmi diterima.",
+   "uraian": "dokumen yang diminta BPK disampaikan bertahap ke folder BPK paling lambat Jumat, 4 Desember 2026 (surat BPK 178/A tanggal 27 November 2026)",
+   "ket": "Pengiriman hanya oleh koordinator atas persetujuan PPK; tiap kamar melengkapi dokumen dan tautannya di folder kerja; butir yang belum tersedia ditandai Menyusul.",
    "mulai": "2026-12-01",
-   "selesai": null,
+   "selesai": "2026-12-04",
    "status": "berjalan",
-   "ket_waktu": "Minggu ke-2 Desember"
+   "ket_waktu": null
   },
   {
    "no": 4,
    "nama": "Pemeriksaan dan klarifikasi",
-   "uraian": "pemeriksaan 25 hari sejak 30 November 2026 - surat BPK 178/A; soft entry 2 Desember 2026 10",
-   "ket": "00 WIB): BPK menelaah dokumen, permintaan tambahan ('dokumen lainnya yang belum tercantum akan diminta kemudian'), klarifikasi.",
+   "uraian": "BPK menelaah dokumen dan meminta klarifikasi; dokumen lain yang belum tercantum pada surat akan diminta kemudian",
+   "ket": "Dasar resmi: pemeriksaan interim laporan keuangan TA 2026 berlangsung 25 hari sejak 30 November 2026; pertemuan pembuka (soft entry) Rabu, 2 Desember 2026 pukul 10:00 WIB di Kantor Pusat, dihadiri Kasubbag TU dan PPK.",
    "mulai": "2026-11-30",
    "selesai": null,
    "status": "berjalan",
