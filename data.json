@@ -1,10 +1,10 @@
 {
  "bentuk": 7,
- "revision": 7710,
+ "revision": 7724,
  "data": {
   "hari": "Selasa",
   "tanggal": "01-12-2026",
-  "jam": "19.50"
+  "jam": "21.07"
  },
  "basis": {
   "kategori": [
@@ -943,7 +943,7 @@
   "permindok": {
    "butir": 24,
    "dengan_dokumen": 24,
-   "berkas": 83,
+   "berkas": 85,
    "belum_diputuskan": 7
   },
   "gap": {
