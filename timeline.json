@@ -1,6 +1,6 @@
 {
  "bentuk": 6,
- "revision": 7570,
+ "revision": 7636,
  "fase": [
   {
    "no": 1,
@@ -45,21 +45,21 @@
   {
    "no": 3,
    "nama": "Sinkronisasi ke GDrive BPK",
-   "uraian": "paket final tiap kategori disalin ke folder resmi BPK",
-   "ket": null,
-   "mulai": "2026-12-08",
+   "uraian": "drop point BKHIT - SULUT; surat BPK 178/A - dokumen bertahap paling lambat 4 Desember 2026) - 1 sampai 4 Desember 2026: form perjadin satu lembar + berkas bukti SPJ (struktur SPJ/KH, KI, KT, Umum, SP2D, KLAIM), dokumen PERMINDOK per butir, berkas navigasi diisi KOORD (satu pintu)",
+   "ket": "Sebelumnya tercatat 'minggu ke-2 Desember; dokumen resmi belum dilihat' - diperbarui 1 Desember 2026 setelah surat resmi diterima.",
+   "mulai": "2026-12-01",
    "selesai": null,
-   "status": "direncanakan",
+   "status": "berjalan",
    "ket_waktu": "Minggu ke-2 Desember"
   },
   {
    "no": 4,
    "nama": "Pemeriksaan dan klarifikasi",
-   "uraian": "BPK menelaah dokumen, permintaan tambahan, klarifikasi",
-   "ket": null,
-   "mulai": null,
+   "uraian": "pemeriksaan 25 hari sejak 30 November 2026 - surat BPK 178/A; soft entry 2 Desember 2026 10",
+   "ket": "00 WIB): BPK menelaah dokumen, permintaan tambahan ('dokumen lainnya yang belum tercantum akan diminta kemudian'), klarifikasi.",
+   "mulai": "2026-11-30",
    "selesai": null,
-   "status": "belum_dijadwalkan",
+   "status": "berjalan",
    "ket_waktu": null
   },
   {
