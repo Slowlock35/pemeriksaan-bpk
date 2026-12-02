@@ -244,10 +244,9 @@
   }
 
   function tombolGantiAkun(auth, kotak) {
-    hapusSesiGmail();                                   // akun lain dipilih: sesi akun lama tidak dipakai lagi
     var ganti = el("button", "tombol tombol--sekunder", "Ganti akun");
     ganti.type = "button";
-    ganti.onclick = function () { masukGmail(auth, true); };
+    ganti.onclick = function () { hapusSesiGmail(); masukGmail(auth, true); };   // sesi akun lama dibuang saat akun lain dipilih
     kotak.appendChild(ganti);
   }
 
@@ -284,7 +283,8 @@
   }
 
   function kirimPermintaan(auth, tok, form, status, kotak) {
-    var nama = $("#login-nama").value.trim(), pesan = $("#login-pesan").value.trim(), kirim = form.querySelector('button[type="submit"]');
+    var nama = $("#login-nama").value.replace(/\s+/g, " ").trim(), pesan = $("#login-pesan").value.replace(/\s+/g, " ").trim(),
+        kirim = form.querySelector('button[type="submit"]');
     if (!tok) { status.textContent = "Sesi masuk sudah habis. Tekan \u201cGanti akun\u201d, masuk lagi, lalu isi form ini."; status.hidden = false; return Promise.resolve(null); }
     if (nama.length < 2) { status.textContent = "Tuliskan nama Anda (minimal 2 huruf)."; status.hidden = false; $("#login-nama").focus(); return Promise.resolve(null); }
     kirim.disabled = true;
