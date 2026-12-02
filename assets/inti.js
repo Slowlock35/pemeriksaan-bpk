@@ -307,10 +307,12 @@
       });
   }
 
-  function bukaGmail(auth) {
-    var frag = new URLSearchParams(window.location.hash.slice(1));           // Google mengembalikan token di bagian #alamat
+  function bukaGmail(auth, bagianAwal) {
+    /* Google mengembalikan token di bagian #alamat; bagian itu harus ditangkap PADA SAAT SKRIPT MULAI (bukan di sini), karena
+       pergantian tab menulis #<tab> ke alamat dan menghapusnya (temuan uji peramban 2 Desember 2026). */
+    var frag = new URLSearchParams(String(bagianAwal || "").replace(/^#/, ""));
     var tok = frag.get("access_token"), gagal = frag.get("error"), umur = parseInt(frag.get("expires_in") || "3600", 10);
-    if (tok || gagal) window.history.replaceState(null, "", window.location.pathname + window.location.search);
+    if ((tok || gagal) && /access_token=|error=/.test(window.location.hash)) window.history.replaceState(null, "", window.location.pathname + window.location.search);
     if (gagal) { hapusSesiGmail(); tampilkanLogin(auth, "gagal"); return Promise.resolve(null); }
     if (!tok) { var s = bacaSesiGmail(); if (s) { tok = s.tok; umur = Math.round((s.exp - Date.now()) / 1000); } }
     if (!tok) { tampilkanLogin(auth, null); return Promise.resolve(null); }
@@ -480,6 +482,7 @@
 
   /* ---------- mulai ---------- */
   function mulai() {
+    var bagianAwal = window.location.hash;                  // dibaca sebelum apa pun mengubah alamat (token Google ada di sini)
     pasangModul();
     /* teks netral sampai data.json memberi tahu cara membuka (mode tautan bertoken atau mode login Gmail) */
     setKunciPesan(false, "Folder kamar dan rincian gap terbuka setelah akses Anda diperiksa.");
@@ -499,7 +502,7 @@
         tampilkanTab(tabDariHash());
         renderSemua();
         var auth = hasil[0].auth || { mode: "token" };
-        if (auth.mode === "gmail") return bukaGmail(auth);          // wajib login Gmail: layar masuk menutupi halaman
+        if (auth.mode === "gmail") return bukaGmail(auth, bagianAwal);   // wajib login Gmail: layar masuk menutupi halaman
         /* ditulis untuk orang yang membuka halaman dari alamat polos: ia harus tahu tautan yang ditekannya bukan tautan
            yang membuka (24 Nov: alamat polos ikut dibagikan di grup) */
         setKunciPesan(false, "Folder kamar dan rincian gap terbuka lewat tautan pada pesan pengumuman rilis " +
