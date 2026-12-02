@@ -1,10 +1,10 @@
 {
  "bentuk": 8,
- "revision": 8701,
+ "revision": 8709,
  "data": {
   "hari": "Rabu",
   "tanggal": "02-12-2026",
-  "jam": "20.24"
+  "jam": "21.17"
  },
  "basis": {
   "kategori": [
@@ -938,10 +938,10 @@
   },
   "permindok": {
    "butir": 24,
-   "dengan_dokumen": 13,
-   "berkas": 63,
+   "dengan_dokumen": 14,
+   "berkas": 151,
    "belum_diputuskan": 0,
-   "progres_rata": 53
+   "progres_rata": 57
   },
   "gap": {
    "total": {
