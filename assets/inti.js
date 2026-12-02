@@ -22,7 +22,7 @@
   var GMAIL_SIMPAN = "halaman-bpk.gmail";    // mode login Gmail: token akses Google sementara {tok, exp} — hanya selama sesi peramban ini
   /* Versi bentuk data yang dipahami skrip ini. Harus sama dengan page_modul.BENTUK (Python):
      peramban menyimpan skrip lama, dan skrip lama yang menerima data bentuk baru tampil kacau. */
-  var BENTUK = 7;
+  var BENTUK = 8;
   var TINGKAT = ["TINGGI", "SEDANG", "RENDAH", "PERLU_VERIFIKASI"];
   var BULAN = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
 

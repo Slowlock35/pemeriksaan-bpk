@@ -1,5 +1,5 @@
 {
- "bentuk": 7,
+ "bentuk": 8,
  "revision": 8468,
  "data": {
   "hari": "Rabu",
@@ -792,7 +792,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 277,
+     "terunggah": 284,
      "baris_indeks": 867
     },
     "ssot_risiko": {
@@ -930,7 +930,7 @@
     "PERLU_VERIFIKASI": 43
    },
    "dokumen": {
-    "terunggah": 4181,
+    "terunggah": 4188,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
