@@ -300,7 +300,7 @@
         var dv = new DataView(buf), subtle = window.crypto.subtle;
         if (String.fromCharCode(dv.getUint8(0), dv.getUint8(1), dv.getUint8(2), dv.getUint8(3)) !== "BPKL" || dv.getUint8(4) !== 2) throw new Error("format");
         var iv = new Uint8Array(buf, 25, 12), isi = new Uint8Array(buf, 37);
-        return subtle.digest("SHA-256", gabungBytes(new Uint8Array(kunciIsi), new TextEncoder().encode("enk")))
+        return subtle.digest("SHA-256", gabungBytes(new Uint8Array(kunciIsi), new TextEncoder().encode("|enk")))
           .then(function (k) { return subtle.importKey("raw", k, "AES-GCM", false, ["decrypt"]); })
           .then(function (k) { return subtle.decrypt({ name: "AES-GCM", iv: iv }, k, isi); })
           .then(function (terang) { return JSON.parse(new TextDecoder("utf-8").decode(terang)); });
