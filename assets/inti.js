@@ -21,6 +21,7 @@
   var BERKAS_KUNCI = "locked.bin";
   var KUNCI_SIMPAN = "halaman-bpk.tautan";   // tautan yang tersimpan di peramban setelah berhasil dibuka sekali
   var GMAIL_SIMPAN = "halaman-bpk.gmail";    // mode login Gmail: token akses Google sementara {tok, exp} — hanya selama sesi peramban ini
+  var STATE_SIMPAN = "halaman-bpk.state";    // mode login Gmail: penanda acak tautan masuk Google pada tab ini (diperiksa saat kembali)
   /* Versi bentuk data yang dipahami skrip ini. Harus sama dengan page_modul.BENTUK (Python):
      peramban menyimpan skrip lama, dan skrip lama yang menerima data bentuk baru tampil kacau. */
   var BENTUK = 8;
@@ -233,8 +234,18 @@
     u.searchParams.set("response_type", "token");
     u.searchParams.set("scope", auth.scope || "https://www.googleapis.com/auth/userinfo.email");
     u.searchParams.set("prompt", pilihAkun ? "select_account" : "consent select_account");
-    u.searchParams.set("state", "bpk-" + Date.now());
+    /* penanda acak tab ini: tautan balik Google hanya diterima bila penandanya sama (tautan #access_token= buatan orang lain ditolak) */
+    var state = "bpk-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10);
+    try { sessionStorage.setItem(STATE_SIMPAN, state); } catch (e) { /* penyimpanan sesi dimatikan: penanda tidak diperiksa */ }
+    u.searchParams.set("state", state);
     window.location.assign(u.toString());
+  }
+
+  function balikDariMasukSendiri(frag) {
+    /* Penanda dipakai satu kali: dibuang setelah diperiksa. Bila penyimpanan sesi dimatikan peramban, penanda tidak dapat diperiksa. */
+    var harapan = null, bisa = false;
+    try { harapan = sessionStorage.getItem(STATE_SIMPAN); bisa = true; sessionStorage.removeItem(STATE_SIMPAN); } catch (e) { /* abaikan */ }
+    return bisa ? (!!harapan && harapan === frag.get("state")) : true;
   }
 
   /* Satu permintaan ke pintu akses (POST JSON; jawaban selalu JSON {ok, ...}): {tok} = minta kunci, {tok, minta:{nama, pesan}} = ajukan akses. */
@@ -352,6 +363,9 @@
     var tok = frag.get("access_token"), gagal = frag.get("error"), umur = parseInt(frag.get("expires_in") || "3600", 10);
     if ((tok || gagal) && /access_token=|error=/.test(window.location.hash)) window.history.replaceState(null, "", window.location.pathname + window.location.search);
     if (gagal) { hapusSesiGmail(); tampilkanLogin(auth, "gagal"); return Promise.resolve(null); }
+    if (tok && !balikDariMasukSendiri(frag)) {            // token di alamat tetapi bukan balasan masuk dari tab ini
+      hapusSesiGmail(); tampilkanLogin(auth, "gagal"); return Promise.resolve(null);
+    }
     if (!tok) { var s = bacaSesiGmail(); if (s) { tok = s.tok; umur = Math.round((s.exp - Date.now()) / 1000); } }
     if (!tok) { tampilkanLogin(auth, null); return Promise.resolve(null); }
     var isiTok = tok;
