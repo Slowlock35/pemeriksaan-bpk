@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://www.googleapis.com; base-uri 'none'; form-action 'none'">
 <title>Monitoring Evaluasi Pemeriksaan BPK · Balai Karantina Sulawesi Utara</title>
 <meta name="description" content="Pemantauan dan evaluasi kemajuan persiapan pemeriksaan BPK per kategori, dari persiapan sampai tindak lanjut. Halaman ini menampilkan keadaan; bukan tempat mengubah status.">
 <meta property="og:type" content="website">
@@ -63,12 +63,25 @@
     <div class="atas__kanan">
       <!-- tombol kembali ke Google Drive: alamatnya ada di bagian terkunci, diisi inti.js setelah terbuka -->
       <a class="tombol tombol--utama atas__drive" id="buka-drive" hidden target="_blank" rel="noopener noreferrer">Buka Google Drive</a>
+      <!-- mode login Gmail: akun yang masuk + tombol keluar, diisi inti.js setelah terbuka -->
+      <p class="sinkron" id="akun" hidden></p>
       <p class="sinkron" id="sinkron" aria-live="polite">Memuat data…</p>
     </div>
   </div>
   <!-- Tab dibangun oleh inti.js dari daftar modul; menambah modul = menambah satu berkas. -->
   <nav class="pembungkus tabs" id="tabs" role="tablist" aria-label="Bagian halaman"></nav>
 </header>
+
+<!-- mode login Gmail (keputusan pemilik 2 Desember 2026): layar masuk menutupi halaman sampai akun terbukti diberi akses.
+     Isi kartu diisi inti.js: Masuk dengan Gmail / Minta akses (permintaan sampai ke Gmail PPK lewat Google Drive). -->
+<div class="login" id="login" role="dialog" aria-labelledby="login-judul" hidden>
+  <div class="login__kartu">
+    <p class="atas__kicker">Balai Karantina Sulawesi Utara · 2026</p>
+    <h2 class="login__judul" id="login-judul">Masuk dengan Gmail</h2>
+    <p class="login__teks" id="login-teks"></p>
+    <div class="login__tombol" id="login-tombol"></div>
+  </div>
+</div>
 
 <main id="utama" class="pembungkus">
   <div class="kunci" id="kunci" role="status" hidden></div>

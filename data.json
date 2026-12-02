@@ -1,10 +1,10 @@
 {
  "bentuk": 7,
- "revision": 8120,
+ "revision": 8468,
  "data": {
   "hari": "Rabu",
   "tanggal": "02-12-2026",
-  "jam": "09.22"
+  "jam": "10.31"
  },
  "basis": {
   "kategori": [
@@ -152,7 +152,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 311,
+     "terunggah": 451,
      "baris_indeks": 189
     },
     "ssot_risiko": {
@@ -688,8 +688,8 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 1691,
-     "baris_indeks": 4380
+     "terunggah": 1713,
+     "baris_indeks": 4537
     },
     "ssot_risiko": {
      "berkas": "SSOT_G11_PERTANGGUNGJAWABAN_GAP-RISIKO_2026_SULUT-690893_v2.xlsx",
@@ -698,9 +698,9 @@
        "SPJ akun 52/53",
        0,
        0,
-       1932,
+       1967,
        0,
-       1932
+       1967
       ],
       [
        "Item FA terpakai (cut-off 30 November 2026 15.26)",
@@ -730,9 +730,9 @@
        "TOTAL",
        199,
        2,
-       1944,
+       1979,
        0,
-       2145
+       2180
       ]
      ]
     },
@@ -752,7 +752,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 64,
+     "terunggah": 65,
      "baris_indeks": 64
     },
     "ssot_risiko": {
@@ -792,7 +792,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 267,
+     "terunggah": 263,
      "baris_indeks": 867
     },
     "ssot_risiko": {
@@ -840,7 +840,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 92,
+     "terunggah": 146,
      "baris_indeks": 9
     },
     "ssot_risiko": {
@@ -897,7 +897,7 @@
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
      "terunggah": 62,
-     "baris_indeks": 30
+     "baris_indeks": 43
     },
     "ssot_risiko": null,
     "tenggat": "2026-11-27",
@@ -930,7 +930,7 @@
     "PERLU_VERIFIKASI": 43
    },
    "dokumen": {
-    "terunggah": 3954,
+    "terunggah": 4167,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
@@ -941,7 +941,7 @@
    "dengan_dokumen": 13,
    "berkas": 62,
    "belum_diputuskan": 0,
-   "progres_rata": 47
+   "progres_rata": 50
   },
   "gap": {
    "total": {
@@ -1057,5 +1057,8 @@
   "lanjut": {
    "tersedia": false
   }
+ },
+ "auth": {
+  "mode": "token"
  }
 }
