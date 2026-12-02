@@ -1,10 +1,10 @@
 {
  "bentuk": 8,
- "revision": 8735,
+ "revision": 8742,
  "data": {
   "hari": "Rabu",
   "tanggal": "02-12-2026",
-  "jam": "22.54"
+  "jam": "23.55"
  },
  "basis": {
   "kategori": [
@@ -169,17 +169,17 @@
       [
        "PERMINTAAN BPK · No. 3",
        28,
-       0,
+       1,
        31,
-       56,
+       55,
        115
       ],
       [
        "PERMINTAAN BPK · No. 12",
        28,
-       0,
+       1,
        31,
-       56,
+       55,
        115
       ],
       [
@@ -217,9 +217,9 @@
       [
        "METODE · Swakelola",
        0,
+       1,
        0,
-       0,
-       5,
+       4,
        5
       ]
      ]
@@ -938,10 +938,10 @@
   },
   "permindok": {
    "butir": 24,
-   "dengan_dokumen": 17,
-   "berkas": 216,
+   "dengan_dokumen": 19,
+   "berkas": 231,
    "belum_diputuskan": 0,
-   "progres_rata": 60
+   "progres_rata": 64
   },
   "gap": {
    "total": {
