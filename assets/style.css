@@ -481,5 +481,10 @@ main { margin-top: 24px; min-height: 60vh; }
 .login__kartu { max-width: 480px; width: 100%; background: var(--kartu); color: var(--tinta); border: 1px solid var(--garis); border-radius: var(--sudut); box-shadow: var(--bayang); padding: 22px 24px; }
 .login__judul { margin: 4px 0 10px; font-size: 22px; color: var(--navy); }
 .login__teks { margin: 0 0 16px; font-size: 15px; line-height: 1.5; }
-.login__tombol { display: flex; flex-wrap: wrap; gap: 10px; }
+.login__form { display: grid; margin: 0 0 14px; }
+.login__label { font-size: 13px; font-weight: 600; color: var(--navy); }
+.login__masukan { font: inherit; font-size: 15px; color: var(--tinta); background: var(--kartu); border: 1px solid var(--garis); border-radius: 8px; padding: 9px 12px; margin: 4px 0 10px; }
+.login__masukan:focus-visible { outline: 2px solid var(--teal); outline-offset: 1px; }
+.login__status { margin: 0 0 12px; font-size: 14px; line-height: 1.45; color: var(--terlambat); }
+.login__tombol { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
 .login__keluar { margin-left: 8px; padding: 4px 12px; font-size: 13px; }

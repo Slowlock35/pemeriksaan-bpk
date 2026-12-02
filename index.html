@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://www.googleapis.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'">
 <title>Monitoring Evaluasi Pemeriksaan BPK · Balai Karantina Sulawesi Utara</title>
 <meta name="description" content="Pemantauan dan evaluasi kemajuan persiapan pemeriksaan BPK per kategori, dari persiapan sampai tindak lanjut. Halaman ini menampilkan keadaan; bukan tempat mengubah status.">
 <meta property="og:type" content="website">
@@ -72,13 +72,22 @@
   <nav class="pembungkus tabs" id="tabs" role="tablist" aria-label="Bagian halaman"></nav>
 </header>
 
-<!-- mode login Gmail (keputusan pemilik 2 Desember 2026): layar masuk menutupi halaman sampai akun terbukti diberi akses.
-     Isi kartu diisi inti.js: Masuk dengan Gmail / Minta akses (permintaan sampai ke Gmail PPK lewat Google Drive). -->
-<div class="login" id="login" role="dialog" aria-labelledby="login-judul" hidden>
+<!-- mode login Gmail (keputusan pemilik 2 Desember 2026): layar masuk menutupi halaman sampai akun terbukti diberi akses
+     (pintu akses di akun pemilik, diisi inti.js). Akun yang belum diberi akses mengisi form permintaan: nama + Gmail tercatat
+     di folder kerja internal dan diberitahukan ke Gmail PPK. -->
+<div class="login" id="login" role="dialog" aria-labelledby="login-judul" aria-describedby="login-teks" hidden>
   <div class="login__kartu">
     <p class="atas__kicker">Balai Karantina Sulawesi Utara · 2026</p>
     <h2 class="login__judul" id="login-judul">Masuk dengan Gmail</h2>
     <p class="login__teks" id="login-teks"></p>
+    <form class="login__form" id="login-form" hidden>
+      <label class="login__label" for="login-nama">Nama Anda</label>
+      <input class="login__masukan" id="login-nama" name="nama" type="text" maxlength="80" autocomplete="name" required>
+      <label class="login__label" for="login-pesan">Keterangan (pilihan)</label>
+      <input class="login__masukan" id="login-pesan" name="pesan" type="text" maxlength="300">
+      <div class="login__tombol"><button class="tombol tombol--utama" type="submit">Kirim permintaan akses</button></div>
+    </form>
+    <p class="login__status" id="login-status" role="status" hidden></p>
     <div class="login__tombol" id="login-tombol"></div>
   </div>
 </div>

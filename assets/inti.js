@@ -11,8 +11,9 @@
  * Halaman hanya menampilkan hasil sinkronisasi; tidak ada cara mengubah status dari sini.
  * Bagian terkunci (locked.bin) dienkripsi AES-GCM. Dua cara membuka (pilihan ada pada data.json -> auth.mode):
  *   token : kunci turunan token pada tautan (mode lama);
- *   gmail : kunci isi tersimpan di satu berkas Google Drive pribadi pemilik yang dibagikan per Gmail — halaman
- *           meminta akses Google membacanya; 200 = terbuka, 403 = akun belum diberi akses -> "Minta akses". */
+ *   gmail : wajib masuk dengan Gmail (scope hanya alamat surel); PINTU AKSES di akun pemilik (Apps Script, auth.akses_url)
+ *           membuktikan token ke Google dan mencocokkan Gmail dengan daftar akses, lalu mengirim kunci isi: terbuka;
+ *           "belum" = akun belum diberi akses -> form permintaan (nama + Gmail -> folder kerja internal + Gmail PPK). */
 (function () {
   "use strict";
 
@@ -210,8 +211,10 @@
   }
 
   /* ---------- mode login Gmail (keputusan pemilik 2 Desember 2026: "ketiak masuk wajib login gmail yang dikebnali") ----------
-   * Tanpa pustaka luar: alur OAuth 2.0 implicit (token akses 1 jam, hanya disimpan selama sesi peramban ini) dengan scope
-   * drive.readonly semata-mata untuk membaca SATU berkas kunci di Drive pemilik. Google yang menegakkan siapa boleh membacanya. */
+   * Tanpa pustaka luar: alur OAuth 2.0 implicit (token akses 1 jam, hanya disimpan selama sesi peramban ini) dengan scope HANYA
+   * alamat surel. Pengenalan akun dan pemberian kunci dilakukan PINTU AKSES di akun pemilik (Apps Script: auth.akses_url):
+   * token dibuktikan ke Google, Gmail dicocokkan dengan daftar akses, lalu kunci isi dikirim - atau "belum" + form permintaan
+   * (nama + Gmail -> Sheet di folder kerja internal + surel ke PPK). Halaman tidak pernah memutuskan sendiri siapa yang boleh masuk. */
   function bacaSesiGmail() {
     try {
       var s = JSON.parse(sessionStorage.getItem(GMAIL_SIMPAN) || "null");
@@ -228,36 +231,47 @@
     u.searchParams.set("client_id", auth.client_id);
     u.searchParams.set("redirect_uri", window.location.origin + window.location.pathname);
     u.searchParams.set("response_type", "token");
-    u.searchParams.set("scope", auth.scope || "https://www.googleapis.com/auth/drive.readonly");
+    u.searchParams.set("scope", auth.scope || "https://www.googleapis.com/auth/userinfo.email");
     u.searchParams.set("prompt", pilihAkun ? "select_account" : "consent select_account");
     u.searchParams.set("state", "bpk-" + Date.now());
     window.location.assign(u.toString());
   }
 
-  /* layar masuk menutupi halaman; keadaan: null (belum masuk) · "belum" (akun tidak berhak) · "gagal" (login gagal/token habis) */
-  function tampilkanLogin(auth, keadaan, surel) {
-    var kartu = $("#login"), teks = $("#login-teks"), kotak = $("#login-tombol");
-    teks.textContent = "";
-    kotak.textContent = "";
+  /* Satu permintaan ke pintu akses (POST JSON; jawaban selalu JSON {ok, ...}): {tok} = minta kunci, {tok, minta:{nama, pesan}} = ajukan akses. */
+  function pintu(auth, isi) {
+    return fetch(auth.akses_url, { method: "POST", body: JSON.stringify(isi), cache: "no-store", redirect: "follow" })
+      .then(function (r) { if (!r.ok) throw new Error("pintu akses (" + r.status + ")"); return r.json(); });
+  }
+
+  function tombolGantiAkun(auth, kotak) {
+    hapusSesiGmail();                                   // akun lain dipilih: sesi akun lama tidak dipakai lagi
+    var ganti = el("button", "tombol tombol--sekunder", "Ganti akun");
+    ganti.type = "button";
+    ganti.onclick = function () { masukGmail(auth, true); };
+    kotak.appendChild(ganti);
+  }
+
+  /* layar masuk menutupi halaman; keadaan: null (belum masuk) · "belum" (akun belum diberi akses) · "gagal" (masuk gagal/token habis) */
+  function tampilkanLogin(auth, keadaan, surel, tok) {
+    var kartu = $("#login"), teks = $("#login-teks"), kotak = $("#login-tombol"), form = $("#login-form"), status = $("#login-status");
+    teks.textContent = ""; kotak.textContent = ""; status.textContent = ""; status.hidden = true;
+    form.hidden = true;
     $("#kunci").hidden = true;
     if (keadaan === "belum") {
       teks.appendChild(el("strong", null, "Akun ini belum diberi akses. "));
       teks.appendChild(document.createTextNode("Anda masuk sebagai " + (surel || "akun Google") +
-        ". Tekan \u201cMinta akses\u201d: permintaan berisi nama dan Gmail Anda sampai ke Gmail PPK untuk disetujui."));
-      var minta = el("a", "tombol tombol--utama", "Minta akses");
-      minta.href = auth.minta_akses;                           // satu-satunya tautan Drive yang diterbitkan (data.json -> auth)
-      minta.target = "_blank"; minta.rel = "noopener noreferrer";
-      kotak.appendChild(minta);
-      var ganti = el("button", "tombol tombol--sekunder", "Ganti akun");
-      ganti.type = "button";
-      ganti.onclick = function () { masukGmail(auth, true); };
-      kotak.appendChild(ganti);
+        ". Isi nama Anda, lalu tekan \u201cKirim permintaan akses\u201d: nama dan Gmail Anda tercatat dan diberitahukan ke PPK untuk disetujui."));
+      form.hidden = false;
+      $("#login-nama").value = "";
+      $("#login-pesan").value = "";
+      form.onsubmit = function (e) { e.preventDefault(); kirimPermintaan(auth, tok || (bacaSesiGmail() || {}).tok, form, status, kotak); };
+      tombolGantiAkun(auth, kotak);
     } else if (keadaan === "gagal") {
       teks.appendChild(document.createTextNode("Masuk dengan Gmail tidak berhasil atau sesi sudah habis. Coba lagi dengan Gmail yang sudah diberi akses PPK."));
       tombolMasuk(auth, kotak);
     } else {
       teks.appendChild(document.createTextNode("Halaman ini terbuka hanya untuk Gmail yang sudah diberi akses PPK. " +
-        "Belum punya akses? Masuk dengan Gmail Anda, lalu tekan \u201cMinta akses\u201d."));
+        "Belum punya akses? Masuk dengan Gmail Anda, lalu isi form permintaan akses."));
       tombolMasuk(auth, kotak);
     }
     kartu.hidden = false;
@@ -269,19 +283,37 @@
     kotak.appendChild(b);
   }
 
-  function tampilkanAkun(tok) {
-    var s = $("#akun");
-    window.fetch("https://www.googleapis.com/oauth2/v3/tokeninfo?access_token=" + encodeURIComponent(tok), { cache: "no-store" })
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (i) {
-        s.textContent = "Masuk sebagai " + ((i && i.email) || "akun Google");
-        var keluar = el("button", "tombol tombol--sekunder login__keluar", "Keluar");
-        keluar.type = "button";
-        keluar.onclick = function () { hapusSesiGmail(); window.location.reload(); };
-        s.appendChild(keluar);
-        s.hidden = false;
+  function kirimPermintaan(auth, tok, form, status, kotak) {
+    var nama = $("#login-nama").value.trim(), pesan = $("#login-pesan").value.trim(), kirim = form.querySelector('button[type="submit"]');
+    if (!tok) { status.textContent = "Sesi masuk sudah habis. Tekan \u201cGanti akun\u201d, masuk lagi, lalu isi form ini."; status.hidden = false; return Promise.resolve(null); }
+    if (nama.length < 2) { status.textContent = "Tuliskan nama Anda (minimal 2 huruf)."; status.hidden = false; $("#login-nama").focus(); return Promise.resolve(null); }
+    kirim.disabled = true;
+    return pintu(auth, { tok: tok, minta: { nama: nama, pesan: pesan } })
+      .then(function (j) {
+        if (!j || j.ok !== true) throw new Error(j && j.sebab === "nama" ? "nama" : "pintu");
+        form.hidden = true;
+        kotak.textContent = "";
+        $("#login-teks").textContent = (j.catatan === "sudah ada" ? "Permintaan akses Anda sudah tercatat" : "Permintaan akses terkirim") +
+          ". PPK menyetujui lewat Gmail; setelah disetujui, buka halaman ini lagi dengan Gmail yang sama.";
+        tombolGantiAkun(auth, kotak);
+        return j;
       })
-      .catch(function () { /* hanya untuk tampilan: abaikan */ });
+      .catch(function (e) {
+        kirim.disabled = false;
+        status.textContent = e.message === "nama" ? "Tuliskan nama Anda (minimal 2 huruf)." : "Permintaan belum terkirim. Periksa koneksi, lalu coba lagi.";
+        status.hidden = false;
+        return null;
+      });
+  }
+
+  function tampilkanAkun(surel) {
+    var s = $("#akun");
+    s.textContent = "Masuk sebagai " + (surel || "akun Google");
+    var keluar = el("button", "tombol tombol--sekunder login__keluar", "Keluar");
+    keluar.type = "button";
+    keluar.onclick = function () { hapusSesiGmail(); window.location.reload(); };
+    s.appendChild(keluar);
+    s.hidden = false;
   }
 
   function gabungBytes() {
@@ -289,6 +321,12 @@
     for (i = 0; i < arguments.length; i++) n += arguments[i].length;
     var out = new Uint8Array(n);
     for (i = 0; i < arguments.length; i++) { out.set(arguments[i], o); o += arguments[i].length; }
+    return out;
+  }
+
+  function heksadesimalKeBytes(hex) {
+    var out = new Uint8Array(hex.length / 2);
+    for (var i = 0; i < out.length; i++) out[i] = parseInt(hex.substr(i * 2, 2), 16);
     return out;
   }
 
@@ -317,23 +355,23 @@
     if (!tok) { var s = bacaSesiGmail(); if (s) { tok = s.tok; umur = Math.round((s.exp - Date.now()) / 1000); } }
     if (!tok) { tampilkanLogin(auth, null); return Promise.resolve(null); }
     var isiTok = tok;
-    return window.fetch("https://www.googleapis.com/drive/v3/files/" + auth.kunci_file_id + "?alt=media",
-                        { headers: { authorization: "Bearer " + isiTok }, cache: "no-store" })
-      .then(function (r) {
-        if (r.status === 403 || r.status === 401) { var e = new Error(String(r.status)); e.status = r.status; throw e; }
-        if (!r.ok) throw new Error("berkas kunci (" + r.status + ")");
-        return r.arrayBuffer();
+    simpanSesiGmail(isiTok, umur);                       // sesi tab: kunjungan berikutnya tidak diminta masuk lagi
+    return pintu(auth, { tok: isiTok })
+      .then(function (j) {
+        if (!j || typeof j !== "object") throw new Error("pintu");
+        if (j.ok !== true) { var e = new Error(j.sebab || "pintu"); e.status = j.sebab === "belum" ? 403 : 500; e.email = j.email; throw e; }
+        if (!/^[0-9a-f]{64}$/.test(String(j.kunci))) throw new Error("kunci");
+        return bukaKunciIsi(heksadesimalKeBytes(j.kunci)).then(function (kunci) { return { kunci: kunci, email: j.email }; });
       })
-      .then(function (kunciIsi) { simpanSesiGmail(isiTok, umur); return bukaKunciIsi(kunciIsi); })
-      .then(function (kunci) { tampilkanAkun(isiTok); return kunci; })
+      .then(function (hasil) { tampilkanAkun(hasil.email); return hasil.kunci; })
       .catch(function (e) {
-        hapusSesiGmail();
-        if (e && e.status === 403) {                                             // akun masuk tapi belum diberi akses
-          return window.fetch("https://www.googleapis.com/oauth2/v3/tokeninfo?access_token=" + encodeURIComponent(isiTok), { cache: "no-store" })
-            .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
-            .then(function (i) { tampilkanLogin(auth, "belum", i && i.email); return null; });
+        if (e && e.status === 403) {                     // akun masuk tapi belum diberi akses: sesi dipertahankan untuk form permintaan
+          tampilkanLogin(auth, "belum", e.email, isiTok);
+          return null;
         }
-        if (String(e.message || e) === "format") throw e;                        // berkas terkunci bukan mode Gmail = salah terbit
+        hapusSesiGmail();
+        var pesan = String(e.message || e);
+        if (pesan === "format" || pesan === "kunci") throw e;   // berkas terkunci bukan mode Gmail / kunci tidak wajar = salah terbit
         tampilkanLogin(auth, "gagal");
         return null;
       });
