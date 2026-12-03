@@ -1,10 +1,10 @@
 {
  "bentuk": 8,
- "revision": 9358,
+ "revision": 9489,
  "data": {
   "hari": "Kamis",
   "tanggal": "03-12-2026",
-  "jam": "21.19"
+  "jam": "23.05"
  },
  "basis": {
   "kategori": [
@@ -16,8 +16,8 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 65,
-     "baris_indeks": 169
+     "terunggah": 68,
+     "baris_indeks": 170
     },
     "ssot_risiko": {
      "berkas": "SSOT_G01_PEMELIHARAAN_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
@@ -34,9 +34,9 @@
        "SPJ · lingkup G01",
        0,
        0,
-       170,
+       171,
        0,
-       170
+       171
       ],
       [
        "PAKET KONTRAK · format referensi BPK",
@@ -96,7 +96,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 1123,
+     "terunggah": 1234,
      "baris_indeks": 1640
     },
     "ssot_risiko": {
@@ -122,9 +122,9 @@
        "KT",
        0,
        null,
-       255,
+       256,
        null,
-       255
+       256
       ],
       [
        "Umum",
@@ -139,7 +139,7 @@
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 3,
-     "SEDANG": 25,
+     "SEDANG": 26,
      "RENDAH": 1,
      "PERLU_VERIFIKASI": 10
     }
@@ -152,8 +152,8 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 461,
-     "baris_indeks": 194
+     "terunggah": 463,
+     "baris_indeks": 195
     },
     "ssot_risiko": {
      "berkas": "SSOT_G03_PENGADAAN_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
@@ -168,17 +168,17 @@
       ],
       [
        "PERMINTAAN BPK · No. 3",
-       20,
+       19,
        3,
-       37,
+       38,
        55,
        115
       ],
       [
        "PERMINTAAN BPK · No. 12",
-       20,
+       19,
        3,
-       37,
+       38,
        55,
        115
       ],
@@ -192,9 +192,9 @@
       ],
       [
        "METODE · E-Purchasing",
-       16,
+       15,
        2,
-       37,
+       38,
        35,
        90
       ],
@@ -688,8 +688,8 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 1723,
-     "baris_indeks": 4476
+     "terunggah": 1746,
+     "baris_indeks": 4565
     },
     "ssot_risiko": {
      "berkas": "SSOT_G11_PERTANGGUNGJAWABAN_GAP-RISIKO_2026_SULUT-690893_v2.xlsx",
@@ -698,9 +698,9 @@
        "SPJ akun 52/53",
        0,
        0,
-       1974,
+       2005,
        0,
-       1974
+       2005
       ],
       [
        "Item FA terpakai (cut-off 30 November 2026 15.26)",
@@ -730,9 +730,9 @@
        "TOTAL",
        191,
        2,
-       1994,
+       2025,
        0,
-       2187
+       2218
       ]
      ]
     },
@@ -778,8 +778,8 @@
     },
     "tenggat": "2026-11-27",
     "gap": {
-     "TINGGI": 0,
-     "SEDANG": 5,
+     "TINGGI": 1,
+     "SEDANG": 4,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 0
     }
@@ -792,7 +792,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 391,
+     "terunggah": 401,
      "baris_indeks": 1224
     },
     "ssot_risiko": {
@@ -924,13 +924,13 @@
    },
    "tenggat_berikut": {},
    "gap": {
-    "TINGGI": 19,
+    "TINGGI": 20,
     "SEDANG": 102,
     "RENDAH": 4,
     "PERLU_VERIFIKASI": 43
    },
    "dokumen": {
-    "terunggah": 4511,
+    "terunggah": 4660,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
@@ -939,13 +939,13 @@
   "permindok": {
    "butir": 24,
    "dengan_dokumen": 22,
-   "berkas": 283,
+   "berkas": 285,
    "belum_diputuskan": 0,
    "progres_rata": 78
   },
   "gap": {
    "total": {
-    "TINGGI": 19,
+    "TINGGI": 20,
     "SEDANG": 102,
     "RENDAH": 4,
     "PERLU_VERIFIKASI": 43
@@ -977,7 +977,7 @@
     },
     "G02": {
      "TINGGI": 3,
-     "SEDANG": 25,
+     "SEDANG": 26,
      "RENDAH": 1,
      "PERLU_VERIFIKASI": 10
     },
@@ -1036,8 +1036,8 @@
      "PERLU_VERIFIKASI": 0
     },
     "G12": {
-     "TINGGI": 0,
-     "SEDANG": 5,
+     "TINGGI": 1,
+     "SEDANG": 4,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 0
     }
