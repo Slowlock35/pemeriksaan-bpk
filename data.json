@@ -1,10 +1,10 @@
 {
  "bentuk": 8,
- "revision": 9072,
+ "revision": 9166,
  "data": {
   "hari": "Kamis",
   "tanggal": "03-12-2026",
-  "jam": "13.37"
+  "jam": "15.44"
  },
  "basis": {
   "kategori": [
@@ -16,8 +16,8 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 65,
-     "baris_indeks": 167
+     "terunggah": 67,
+     "baris_indeks": 169
     },
     "ssot_risiko": {
      "berkas": "SSOT_G01_PEMELIHARAAN_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
@@ -34,9 +34,9 @@
        "SPJ · lingkup G01",
        0,
        0,
-       168,
+       170,
        0,
-       168
+       170
       ],
       [
        "PAKET KONTRAK · format referensi BPK",
@@ -160,25 +160,25 @@
      "baris": [
       [
        "PERMINTAAN BPK · No. 1",
-       3,
+       2,
        0,
-       3,
+       4,
        1,
        7
       ],
       [
        "PERMINTAAN BPK · No. 3",
-       22,
-       1,
-       37,
+       21,
+       3,
+       36,
        55,
        115
       ],
       [
        "PERMINTAAN BPK · No. 12",
-       22,
-       1,
-       37,
+       21,
+       3,
+       36,
        55,
        115
       ],
@@ -192,9 +192,9 @@
       ],
       [
        "METODE · E-Purchasing",
-       18,
-       0,
-       37,
+       17,
+       2,
+       36,
        35,
        90
       ],
@@ -227,9 +227,9 @@
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 6,
-     "SEDANG": 11,
+     "SEDANG": 13,
      "RENDAH": 1,
-     "PERLU_VERIFIKASI": 3
+     "PERLU_VERIFIKASI": 2
     }
    },
    {
@@ -688,8 +688,8 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 1716,
-     "baris_indeks": 4457
+     "terunggah": 1723,
+     "baris_indeks": 4476
     },
     "ssot_risiko": {
      "berkas": "SSOT_G11_PERTANGGUNGJAWABAN_GAP-RISIKO_2026_SULUT-690893_v2.xlsx",
@@ -698,15 +698,15 @@
        "SPJ akun 52/53",
        0,
        0,
-       1967,
+       1974,
        0,
-       1967
+       1974
       ],
       [
        "Item FA terpakai (cut-off 30 November 2026 15.26)",
-       190,
+       182,
        0,
-       12,
+       20,
        0,
        202
       ],
@@ -728,11 +728,11 @@
       ],
       [
        "TOTAL",
-       199,
+       191,
        2,
-       1979,
+       1994,
        0,
-       2180
+       2187
       ]
      ]
     },
@@ -752,8 +752,8 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 83,
-     "baris_indeks": 68
+     "terunggah": 85,
+     "baris_indeks": 83
     },
     "ssot_risiko": {
      "berkas": "SSOT_G12_PNBP_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
@@ -793,16 +793,16 @@
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
      "terunggah": 312,
-     "baris_indeks": 1231
+     "baris_indeks": 1224
     },
     "ssot_risiko": {
-     "berkas": "SSOT_G13_BELANJA51_GAP-RISIKO_2026_SULUT-690893_v35.xlsx",
+     "berkas": "SSOT_G13_BELANJA51_GAP-RISIKO_2026_SULUT-690893_v36.xlsx",
      "baris": [
       [
        "ITEM FA",
-       6,
+       8,
        0,
-       48,
+       46,
        0,
        54
       ],
@@ -810,9 +810,9 @@
        "SPJ",
        0,
        0,
-       327,
+       328,
        0,
-       327
+       328
       ],
       [
        "ITEM FA lembur (512211/512212)",
@@ -897,7 +897,7 @@
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
      "terunggah": 75,
-     "baris_indeks": 43
+     "baris_indeks": 56
     },
     "ssot_risiko": null,
     "tenggat": "2026-11-27",
@@ -925,12 +925,12 @@
    "tenggat_berikut": {},
    "gap": {
     "TINGGI": 19,
-    "SEDANG": 100,
+    "SEDANG": 102,
     "RENDAH": 4,
-    "PERLU_VERIFIKASI": 44
+    "PERLU_VERIFIKASI": 43
    },
    "dokumen": {
-    "terunggah": 4325,
+    "terunggah": 4336,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
@@ -946,9 +946,9 @@
   "gap": {
    "total": {
     "TINGGI": 19,
-    "SEDANG": 100,
+    "SEDANG": 102,
     "RENDAH": 4,
-    "PERLU_VERIFIKASI": 44
+    "PERLU_VERIFIKASI": 43
    },
    "per_kategori": {
     "G08": {
@@ -1019,9 +1019,9 @@
     },
     "G03": {
      "TINGGI": 6,
-     "SEDANG": 11,
+     "SEDANG": 13,
      "RENDAH": 1,
-     "PERLU_VERIFIKASI": 3
+     "PERLU_VERIFIKASI": 2
     },
     "G01": {
      "TINGGI": 3,
