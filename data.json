@@ -1,10 +1,10 @@
 {
  "bentuk": 8,
- "revision": 9036,
+ "revision": 9056,
  "data": {
   "hari": "Kamis",
   "tanggal": "03-12-2026",
-  "jam": "12.39"
+  "jam": "12.56"
  },
  "basis": {
   "kategori": [
@@ -16,8 +16,8 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 64,
-     "baris_indeks": 166
+     "terunggah": 65,
+     "baris_indeks": 167
     },
     "ssot_risiko": {
      "berkas": "SSOT_G01_PEMELIHARAAN_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
@@ -34,9 +34,9 @@
        "SPJ · lingkup G01",
        0,
        0,
-       167,
+       168,
        0,
-       167
+       168
       ],
       [
        "PAKET KONTRAK · format referensi BPK",
@@ -48,19 +48,19 @@
       ],
       [
        "KEADAAN ITEM · BELUM ADA SPJ TERHUBUNG",
-       11,
+       10,
        0,
        0,
        0,
-       11
+       10
       ],
       [
        "KEADAAN ITEM · LAMPIRAN BELUM ADA",
-       4,
+       5,
        0,
        0,
        0,
-       4
+       5
       ],
       [
        "KEADAAN ITEM · TERKOVER",
@@ -930,7 +930,7 @@
     "PERLU_VERIFIKASI": 44
    },
    "dokumen": {
-    "terunggah": 4324,
+    "terunggah": 4325,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
@@ -938,10 +938,10 @@
   },
   "permindok": {
    "butir": 24,
-   "dengan_dokumen": 21,
-   "berkas": 270,
+   "dengan_dokumen": 22,
+   "berkas": 281,
    "belum_diputuskan": 0,
-   "progres_rata": 74
+   "progres_rata": 76
   },
   "gap": {
    "total": {
