@@ -1,10 +1,10 @@
 {
  "bentuk": 8,
- "revision": 9980,
+ "revision": 10070,
  "data": {
   "hari": "Jumat",
   "tanggal": "04-12-2026",
-  "jam": "10.32"
+  "jam": "13.16"
  },
  "basis": {
   "kategori": [
@@ -97,7 +97,7 @@
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
      "terunggah": 1295,
-     "baris_indeks": 1534
+     "baris_indeks": 1533
     },
     "ssot_risiko": {
      "berkas": "SSOT_G02_PERJADIN_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
@@ -138,7 +138,7 @@
     },
     "tenggat": "2026-11-27",
     "gap": {
-     "TINGGI": 4,
+     "TINGGI": 5,
      "SEDANG": 33,
      "RENDAH": 1,
      "PERLU_VERIFIKASI": 10
@@ -752,8 +752,8 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 86,
-     "baris_indeks": 86
+     "terunggah": 88,
+     "baris_indeks": 88
     },
     "ssot_risiko": {
      "berkas": "SSOT_G12_PNBP_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
@@ -792,7 +792,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 400,
+     "terunggah": 414,
      "baris_indeks": 1349
     },
     "ssot_risiko": {
@@ -924,13 +924,13 @@
    },
    "tenggat_berikut": {},
    "gap": {
-    "TINGGI": 21,
+    "TINGGI": 22,
     "SEDANG": 110,
     "RENDAH": 4,
     "PERLU_VERIFIKASI": 43
    },
    "dokumen": {
-    "terunggah": 4586,
+    "terunggah": 4602,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
@@ -945,7 +945,7 @@
   },
   "gap": {
    "total": {
-    "TINGGI": 21,
+    "TINGGI": 22,
     "SEDANG": 110,
     "RENDAH": 4,
     "PERLU_VERIFIKASI": 43
@@ -976,7 +976,7 @@
      "PERLU_VERIFIKASI": 2
     },
     "G02": {
-     "TINGGI": 4,
+     "TINGGI": 5,
      "SEDANG": 33,
      "RENDAH": 1,
      "PERLU_VERIFIKASI": 10
