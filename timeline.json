@@ -1,6 +1,6 @@
 {
  "bentuk": 8,
- "revision": 10403,
+ "revision": 10414,
  "fase": [
   {
    "no": 1,
@@ -19,7 +19,7 @@
    "ket": "Gap isi dan eksekusi yang ditunda dari Fase 1 dikerjakan di sini; validator checklist Dede, Sakir, dan Arrow untuk semua belanja 51, 52, 53. PEMILIK 27 Nov 2026 malam: fase 2 DIMULAI 28 Nov 2026. Fokus pengawalan = pra audit / temuan audit internal; unggah dokumen dan perbaikan data tetap boleh. Yang dipra-audit: kesesuaian dokumen dan daftar, simulasi audit, gap yang mengakomodasi risiko temuan administrasi, simulasi nilai temuan potensi TGR (alat KOORD). Temuan pra audit = gap fase 2 di domain kamar; eskalasi via person oleh KOORD satu per satu atas persetujuan pemilik. Prioritas drop point = perjadin (G02 dipercepat: unggah SPJ di daftar SharePoint, update, validasi). Cut-off realisasi 30 Nov 2026 sesuai FA Detail (sampai diterbitkan pemilik: dasar data tetap FA Detail cut-off 19 Nov 2026 07.12). Rujukan:",
    "mulai": "2026-11-28",
    "selesai": "2026-12-04",
-   "status": "berjalan",
+   "status": "selesai",
    "ket_waktu": null
   },
   {
@@ -29,7 +29,7 @@
    "ket": "Pengiriman hanya oleh koordinator atas persetujuan PPK; tiap kamar melengkapi dokumen dan tautannya di folder kerja; butir yang belum tersedia ditandai Menyusul.",
    "mulai": "2026-12-01",
    "selesai": "2026-12-04",
-   "status": "berjalan",
+   "status": "selesai",
    "ket_waktu": null
   },
   {
