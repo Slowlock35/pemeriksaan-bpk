@@ -1,10 +1,10 @@
 {
  "bentuk": 8,
- "revision": 10070,
+ "revision": 10093,
  "data": {
   "hari": "Jumat",
   "tanggal": "04-12-2026",
-  "jam": "13.16"
+  "jam": "14.15"
  },
  "basis": {
   "kategori": [
@@ -17,7 +17,7 @@
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
      "terunggah": 66,
-     "baris_indeks": 170
+     "baris_indeks": 0
     },
     "ssot_risiko": {
      "berkas": "SSOT_G01_PEMELIHARAAN_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
@@ -792,7 +792,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 414,
+     "terunggah": 416,
      "baris_indeks": 1349
     },
     "ssot_risiko": {
@@ -930,7 +930,7 @@
     "PERLU_VERIFIKASI": 43
    },
    "dokumen": {
-    "terunggah": 4602,
+    "terunggah": 4604,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
