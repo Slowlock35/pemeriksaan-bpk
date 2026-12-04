@@ -1,10 +1,10 @@
 {
  "bentuk": 8,
- "revision": 10217,
+ "revision": 10269,
  "data": {
   "hari": "Jumat",
   "tanggal": "04-12-2026",
-  "jam": "19.27"
+  "jam": "19.42"
  },
  "basis": {
   "kategori": [
@@ -969,12 +969,6 @@
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 4
     },
-    "G15": {
-     "TINGGI": 0,
-     "SEDANG": 4,
-     "RENDAH": 1,
-     "PERLU_VERIFIKASI": 2
-    },
     "G02": {
      "TINGGI": 6,
      "SEDANG": 34,
@@ -1005,12 +999,6 @@
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 2
     },
-    "G11": {
-     "TINGGI": 4,
-     "SEDANG": 18,
-     "RENDAH": 1,
-     "PERLU_VERIFIKASI": 6
-    },
     "G14": {
      "TINGGI": 0,
      "SEDANG": 5,
@@ -1020,6 +1008,18 @@
     "G03": {
      "TINGGI": 6,
      "SEDANG": 13,
+     "RENDAH": 1,
+     "PERLU_VERIFIKASI": 2
+    },
+    "G11": {
+     "TINGGI": 4,
+     "SEDANG": 18,
+     "RENDAH": 1,
+     "PERLU_VERIFIKASI": 6
+    },
+    "G15": {
+     "TINGGI": 0,
+     "SEDANG": 4,
      "RENDAH": 1,
      "PERLU_VERIFIKASI": 2
     },
