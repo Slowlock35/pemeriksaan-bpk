@@ -1,10 +1,10 @@
 {
  "bentuk": 8,
- "revision": 10727,
+ "revision": 10736,
  "data": {
   "hari": "Minggu",
   "tanggal": "06-12-2026",
-  "jam": "16.15"
+  "jam": "16.59"
  },
  "basis": {
   "kategori": [
@@ -796,7 +796,7 @@
      "baris_indeks": 1536
     },
     "ssot_risiko": {
-     "berkas": "SSOT_G13_BELANJA51_GAP-RISIKO_2026_SULUT-690893_v45.xlsx",
+     "berkas": "SSOT_G13_BELANJA51_GAP-RISIKO_2026_SULUT-690893_v46.xlsx",
      "baris": [
       [
        "ITEM FA",
@@ -827,7 +827,7 @@
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 1,
-     "SEDANG": 7,
+     "SEDANG": 8,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 3
     }
@@ -925,7 +925,7 @@
    "tenggat_berikut": {},
    "gap": {
     "TINGGI": 19,
-    "SEDANG": 117,
+    "SEDANG": 118,
     "RENDAH": 6,
     "PERLU_VERIFIKASI": 44
    },
@@ -946,7 +946,7 @@
   "gap": {
    "total": {
     "TINGGI": 19,
-    "SEDANG": 117,
+    "SEDANG": 118,
     "RENDAH": 6,
     "PERLU_VERIFIKASI": 44
    },
@@ -971,7 +971,7 @@
     },
     "G13": {
      "TINGGI": 1,
-     "SEDANG": 7,
+     "SEDANG": 8,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 3
     },
