@@ -37,7 +37,10 @@ Halaman.daftar({
 
     /* saringan lembar dan 'punya gap tinggi' berlaku pada kedua keadaan (terkunci: hanya hitungan kolom) */
     H.keadaan.jalurBuka = H.keadaan.jalurBuka || {};
+    H.keadaan.jalurKolom = H.keadaan.jalurKolom || {};
+    var BATAS = 8;                                            // kartu per kolom sebelum "tampilkan lainnya"
     var saring = H.keadaan.jalurSaring || "SEMUA", tinggi = !!H.keadaan.jalurTinggi;
+    var cocokAktif = saring !== "SEMUA" || tinggi;            // ada saringan: seluruh hasil saringan ditampilkan
     var lembar = [];
     butir.forEach(function (b) { if (lembar.indexOf(b.lembar) < 0) lembar.push(b.lembar); });
     if (saring !== "SEMUA" && lembar.indexOf(saring) < 0) saring = H.keadaan.jalurSaring = "SEMUA";
@@ -83,7 +86,21 @@ Halaman.daftar({
       kolom.appendChild(kepala);
       isi.sort(function (a, b) { return (b.gap.TINGGI - a.gap.TINGGI) || (parseInt(a.no, 10) || 999) - (parseInt(b.no, 10) || 999); });
       var daftar = H.el("div", "jalur__daftar");
-      isi.forEach(function (b) { daftar.appendChild(kartu(H, b, TAHAP, tahapKe, dibaca)); });
+      /* kolom panjang tidak memanjangkan papan: paling banyak BATAS kartu dulu (yang ber-gap tinggi di atas), sisanya dibuka bila perlu */
+      var semuaTampil = !!H.keadaan.jalurKolom[t.id];
+      var ditampilkan = semuaTampil || cocokAktif ? isi : isi.slice(0, BATAS);
+      ditampilkan.forEach(function (b) { daftar.appendChild(kartu(H, b, TAHAP, tahapKe, dibaca)); });
+      if (isi.length > ditampilkan.length) {
+        var lebih = H.el("button", "jalur__lainnya", "Tampilkan " + (isi.length - ditampilkan.length) + " butir lainnya di tahap ini");
+        lebih.type = "button";
+        lebih.onclick = function () { H.keadaan.jalurKolom[t.id] = true; H.renderUlang(); };
+        daftar.appendChild(lebih);
+      } else if (semuaTampil && isi.length > BATAS) {
+        var ringkas = H.el("button", "jalur__lainnya", "Ringkaskan ke " + BATAS + " kartu");
+        ringkas.type = "button";
+        ringkas.onclick = function () { H.keadaan.jalurKolom[t.id] = false; H.renderUlang(); };
+        daftar.appendChild(ringkas);
+      }
       if (rinci && !daftar.children.length) {
         daftar.appendChild(H.kosong(saring === "SEMUA" && !tinggi ? "Belum ada butir di tahap ini."
           : "Tidak ada butir di tahap ini untuk saringan yang dipilih.", "centang"));
