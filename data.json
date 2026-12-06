@@ -1,10 +1,10 @@
 {
  "bentuk": 9,
- "revision": 10840,
+ "revision": 10846,
  "data": {
   "hari": "Minggu",
   "tanggal": "06-12-2026",
-  "jam": "21.47"
+  "jam": "22.02"
  },
  "basis": {
   "kategori": [
@@ -793,10 +793,10 @@
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
      "terunggah": 529,
-     "baris_indeks": 1536
+     "baris_indeks": 1542
     },
     "ssot_risiko": {
-     "berkas": "SSOT_G13_BELANJA51_GAP-RISIKO_2026_SULUT-690893_v48.xlsx",
+     "berkas": "SSOT_G13_BELANJA51_GAP-RISIKO_2026_SULUT-690893_v49.xlsx",
      "baris": [
       [
        "ITEM FA",
