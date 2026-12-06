@@ -1,10 +1,10 @@
 {
- "bentuk": 8,
- "revision": 10781,
+ "bentuk": 9,
+ "revision": 10800,
  "data": {
   "hari": "Minggu",
   "tanggal": "06-12-2026",
-  "jam": "19.42"
+  "jam": "20.11"
  },
  "basis": {
   "kategori": [
@@ -936,12 +936,23 @@
     "dibaca_dari_drive": true
    }
   },
+  "jalur": {
+   "butir": 29,
+   "tahap": {
+    "diminta": 3,
+    "kerja": 1,
+    "periksa": 0,
+    "bpk": 25
+   },
+   "tinggi": 2,
+   "dibaca": true
+  },
   "permindok": {
    "butir": 28,
-   "dengan_dokumen": 22,
-   "berkas": 251,
+   "dengan_dokumen": 24,
+   "berkas": 598,
    "belum_diputuskan": 0,
-   "progres_rata": 76
+   "progres_rata": 78
   },
   "gap": {
    "total": {

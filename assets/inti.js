@@ -23,8 +23,9 @@
   var GMAIL_SIMPAN = "halaman-bpk.gmail";    // mode login Gmail: token akses Google sementara {tok, exp} — hanya selama sesi peramban ini
   var STATE_SIMPAN = "halaman-bpk.state";    // mode login Gmail: penanda acak tautan masuk Google pada tab ini (diperiksa saat kembali)
   /* Versi bentuk data yang dipahami skrip ini. Harus sama dengan page_modul.BENTUK (Python):
-     peramban menyimpan skrip lama, dan skrip lama yang menerima data bentuk baru tampil kacau. */
-  var BENTUK = 8;
+     peramban menyimpan skrip lama, dan skrip lama yang menerima data bentuk baru tampil kacau.
+     9 (6 Desember 2026): modul `jalur` — papan pipeline permintaan BPK. */
+  var BENTUK = 9;
   var TINGKAT = ["TINGGI", "SEDANG", "RENDAH", "PERLU_VERIFIKASI"];
   var BULAN = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
 

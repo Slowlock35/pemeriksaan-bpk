@@ -22,6 +22,11 @@ Halaman.daftar({
       tombol.type = "button";
       tombol.onclick = function () { H.bukaTab("unggah"); };
       aksi.appendChild(tombol);
+      /* pintu masuk ke papan jalur: posisi tiap permintaan BPK dan gap yang menyangkut (kata pemilik 6 Desember 2026 19.26.51) */
+      var jalur = H.el("button", "tombol tombol--sekunder", "Lihat jalur permintaan BPK");
+      jalur.type = "button";
+      jalur.onclick = function () { H.bukaTab("jalur"); };
+      aksi.appendChild(jalur);
       p.appendChild(aksi);
     }
 
