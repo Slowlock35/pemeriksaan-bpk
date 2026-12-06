@@ -59,7 +59,7 @@ Halaman.daftar({
       tombol(l + " · " + jumlahLembar(l), l, saring === l && !tinggi, function () { H.keadaan.jalurSaring = l; H.keadaan.jalurTinggi = false; H.renderUlang(); });
     });
     if (butir.some(function (b) { return b.gap.TINGGI > 0; })) {
-      tombol("Punya gap tinggi · " + buka.tinggi, "TINGGI", tinggi, function () { H.keadaan.jalurTinggi = true; H.renderUlang(); });
+      tombol("Punya gap tinggi · " + buka.tinggi, "TINGGI", tinggi, function () { H.keadaan.jalurSaring = "SEMUA"; H.keadaan.jalurTinggi = true; H.renderUlang(); });
     }
     p.appendChild(chip);
 
@@ -85,7 +85,8 @@ Halaman.daftar({
       var daftar = H.el("div", "jalur__daftar");
       isi.forEach(function (b) { daftar.appendChild(kartu(H, b, TAHAP, tahapKe, dibaca)); });
       if (rinci && !daftar.children.length) {
-        daftar.appendChild(H.kosong("Tidak ada butir di tahap ini untuk saringan yang dipilih.", "centang"));
+        daftar.appendChild(H.kosong(saring === "SEMUA" && !tinggi ? "Belum ada butir di tahap ini."
+          : "Tidak ada butir di tahap ini untuk saringan yang dipilih.", "centang"));
       }
       kolom.appendChild(daftar);
       papan.appendChild(kolom);
@@ -101,7 +102,7 @@ Halaman.daftar({
     (rinci.bagian || []).forEach(function (g) {
       var k = H.el("div", "kartu kartu--lebar jalur__bagian");
       var teks = H.el("div");
-      teks.appendChild(H.el("strong", null, "Berkas tingkat bagian pada " + g.nama));
+      teks.appendChild(H.el("strong", null, "Berkas tingkat bagian: " + g.nama));
       teks.appendChild(H.el("div", "aksi-unggah__ket",
         (g.bantu == null ? "jumlah di folder kerja belum terbaca dari Drive" : g.bantu + " berkas di folder kerja") + " · " +
         (g.terkirim ? g.terkirim + " berkas sudah tersalin ke folder BPK" + (g.terakhir ? " (terakhir " + H.tgl(g.terakhir.slice(0, 10)) + ")" : "")
@@ -298,7 +299,7 @@ Halaman.daftar({
         t.onclick = function () { H.keadaan.jalurBuka[kunci] = !terbuka; H.renderUlang(); };
         d.appendChild(t);
         if (terbuka) {
-          var dk = H.el("ul", "daftar-gap");
+          var dk = H.el("ul", "daftar-gap jalur__gap-kamar");
           b.kamar_gap.slice().sort(function (x, y) { return H.tingkat.indexOf(x.tingkat) - H.tingkat.indexOf(y.tingkat); })
             .forEach(function (g) { dk.appendChild(kartuGap(H, g)); });
           d.appendChild(dk);
