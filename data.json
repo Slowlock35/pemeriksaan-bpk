@@ -1,10 +1,10 @@
 {
  "bentuk": 9,
- "revision": 10957,
+ "revision": 10965,
  "data": {
   "hari": "Senin",
   "tanggal": "07-12-2026",
-  "jam": "08.42"
+  "jam": "08.52"
  },
  "basis": {
   "kategori": [
@@ -905,7 +905,7 @@
      "TINGGI": 0,
      "SEDANG": 4,
      "RENDAH": 1,
-     "PERLU_VERIFIKASI": 2
+     "PERLU_VERIFIKASI": 3
     }
    }
   ]
@@ -927,7 +927,7 @@
     "TINGGI": 19,
     "SEDANG": 123,
     "RENDAH": 6,
-    "PERLU_VERIFIKASI": 44
+    "PERLU_VERIFIKASI": 45
    },
    "dokumen": {
     "terunggah": 4733,
@@ -959,7 +959,7 @@
     "TINGGI": 19,
     "SEDANG": 123,
     "RENDAH": 6,
-    "PERLU_VERIFIKASI": 44
+    "PERLU_VERIFIKASI": 45
    },
    "per_kategori": {
     "G08": {
@@ -1020,7 +1020,7 @@
      "TINGGI": 0,
      "SEDANG": 4,
      "RENDAH": 1,
-     "PERLU_VERIFIKASI": 2
+     "PERLU_VERIFIKASI": 3
     },
     "G02": {
      "TINGGI": 6,
