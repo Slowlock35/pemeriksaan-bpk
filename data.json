@@ -1,10 +1,10 @@
 {
  "bentuk": 9,
- "revision": 11373,
+ "revision": 11392,
  "data": {
   "hari": "Selasa",
   "tanggal": "08-12-2026",
-  "jam": "14.29"
+  "jam": "15.39"
  },
  "basis": {
   "kategori": [
@@ -97,7 +97,7 @@
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
      "terunggah": 1295,
-     "baris_indeks": 1533
+     "baris_indeks": 1536
     },
     "ssot_risiko": {
      "berkas": "SSOT_G02_PERJADIN_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
