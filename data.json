@@ -1,10 +1,10 @@
 {
  "bentuk": 9,
- "revision": 11343,
+ "revision": 11373,
  "data": {
   "hari": "Selasa",
   "tanggal": "08-12-2026",
-  "jam": "13.00"
+  "jam": "14.29"
  },
  "basis": {
   "kategori": [
@@ -138,7 +138,7 @@
     },
     "tenggat": "2026-11-27",
     "gap": {
-     "TINGGI": 7,
+     "TINGGI": 6,
      "SEDANG": 38,
      "RENDAH": 2,
      "PERLU_VERIFIKASI": 9
@@ -793,7 +793,7 @@
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
      "terunggah": 594,
-     "baris_indeks": 1545
+     "baris_indeks": 1565
     },
     "ssot_risiko": {
      "berkas": "SSOT_G13_BELANJA51_GAP-RISIKO_2026_SULUT-690893_v50.xlsx",
@@ -827,7 +827,7 @@
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 2,
-     "SEDANG": 13,
+     "SEDANG": 14,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 4
     }
@@ -924,8 +924,8 @@
    },
    "tenggat_berikut": {},
    "gap": {
-    "TINGGI": 22,
-    "SEDANG": 126,
+    "TINGGI": 21,
+    "SEDANG": 127,
     "RENDAH": 6,
     "PERLU_VERIFIKASI": 45
    },
@@ -956,8 +956,8 @@
   },
   "gap": {
    "total": {
-    "TINGGI": 22,
-    "SEDANG": 126,
+    "TINGGI": 21,
+    "SEDANG": 127,
     "RENDAH": 6,
     "PERLU_VERIFIKASI": 45
    },
@@ -982,7 +982,7 @@
     },
     "G13": {
      "TINGGI": 2,
-     "SEDANG": 13,
+     "SEDANG": 14,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 4
     },
@@ -1023,7 +1023,7 @@
      "PERLU_VERIFIKASI": 3
     },
     "G02": {
-     "TINGGI": 7,
+     "TINGGI": 6,
      "SEDANG": 38,
      "RENDAH": 2,
      "PERLU_VERIFIKASI": 9
