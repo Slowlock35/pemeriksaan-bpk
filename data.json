@@ -1,10 +1,10 @@
 {
  "bentuk": 9,
- "revision": 11504,
+ "revision": 11509,
  "data": {
   "hari": "Rabu",
   "tanggal": "09-12-2026",
-  "jam": "01.35"
+  "jam": "02.10"
  },
  "basis": {
   "kategori": [
@@ -227,7 +227,7 @@
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 4,
-     "SEDANG": 14,
+     "SEDANG": 15,
      "RENDAH": 2,
      "PERLU_VERIFIKASI": 2
     }
@@ -280,8 +280,8 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 185,
-     "baris_indeks": 12
+     "terunggah": 211,
+     "baris_indeks": 13
     },
     "ssot_risiko": {
      "berkas": "SSOT_G05_BACKUP-SIMLAB-QUVERA_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
@@ -925,12 +925,12 @@
    "tenggat_berikut": {},
    "gap": {
     "TINGGI": 20,
-    "SEDANG": 128,
+    "SEDANG": 129,
     "RENDAH": 6,
     "PERLU_VERIFIKASI": 45
    },
    "dokumen": {
-    "terunggah": 4981,
+    "terunggah": 5007,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
@@ -957,7 +957,7 @@
   "gap": {
    "total": {
     "TINGGI": 20,
-    "SEDANG": 128,
+    "SEDANG": 129,
     "RENDAH": 6,
     "PERLU_VERIFIKASI": 45
    },
@@ -1006,7 +1006,7 @@
     },
     "G03": {
      "TINGGI": 4,
-     "SEDANG": 14,
+     "SEDANG": 15,
      "RENDAH": 2,
      "PERLU_VERIFIKASI": 2
     },
