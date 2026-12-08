@@ -1,10 +1,10 @@
 {
  "bentuk": 9,
- "revision": 11500,
+ "revision": 11503,
  "data": {
   "hari": "Rabu",
   "tanggal": "09-12-2026",
-  "jam": "01.08"
+  "jam": "01.31"
  },
  "basis": {
   "kategori": [
@@ -280,35 +280,59 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 2556,
-     "baris_indeks": 4565
+     "terunggah": 124,
+     "baris_indeks": 12
     },
     "ssot_risiko": {
-     "berkas": "SSOT_G13_BELANJA51_GAP-RISIKO_2026_SULUT-690893_v50.xlsx",
+     "berkas": "SSOT_G05_BACKUP-SIMLAB-QUVERA_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
      "baris": [
       [
-       "ITEM FA",
-       8,
+       "Baris butir · KH (SIMLAB, Quvera, pencatatan manual)",
        0,
-       46,
+       1,
        0,
-       54
+       2,
+       3
       ],
       [
-       "SPJ",
+       "Baris butir · KI (SIMLAB, Quvera, pencatatan manual)",
        0,
+       1,
        0,
-       328,
-       0,
-       328
+       2,
+       3
       ],
       [
-       "ITEM FA lembur (512211/512212)",
-       8,
+       "Baris butir · KT (SIMLAB, Quvera, pencatatan manual)",
+       0,
+       1,
+       0,
+       2,
+       3
+      ],
+      [
+       "Baris butir · semua teknis",
+       0,
+       3,
+       0,
+       6,
+       9
+      ],
+      [
+       "Kartu gap register · fase 1 (dihitung halaman)",
+       0,
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       "Kartu gap register · fase 2 (dikerjakan di Fase 2)",
        0,
        0,
        0,
-       8
+       0,
+       0
       ]
      ]
     },
@@ -803,7 +827,7 @@
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 2,
-     "SEDANG": 15,
+     "SEDANG": 14,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 4
     }
@@ -901,12 +925,12 @@
    "tenggat_berikut": {},
    "gap": {
     "TINGGI": 20,
-    "SEDANG": 129,
+    "SEDANG": 128,
     "RENDAH": 6,
     "PERLU_VERIFIKASI": 45
    },
    "dokumen": {
-    "terunggah": 7352,
+    "terunggah": 4920,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
@@ -933,7 +957,7 @@
   "gap": {
    "total": {
     "TINGGI": 20,
-    "SEDANG": 129,
+    "SEDANG": 128,
     "RENDAH": 6,
     "PERLU_VERIFIKASI": 45
    },
@@ -958,7 +982,7 @@
     },
     "G13": {
      "TINGGI": 2,
-     "SEDANG": 15,
+     "SEDANG": 14,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 4
     },
