@@ -1,10 +1,10 @@
 {
  "bentuk": 9,
- "revision": 11496,
+ "revision": 11500,
  "data": {
   "hari": "Rabu",
   "tanggal": "09-12-2026",
-  "jam": "00.12"
+  "jam": "01.08"
  },
  "basis": {
   "kategori": [
@@ -280,59 +280,35 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 101,
-     "baris_indeks": 12
+     "terunggah": 2556,
+     "baris_indeks": 4565
     },
     "ssot_risiko": {
-     "berkas": "SSOT_G05_BACKUP-SIMLAB-QUVERA_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
+     "berkas": "SSOT_G13_BELANJA51_GAP-RISIKO_2026_SULUT-690893_v50.xlsx",
      "baris": [
       [
-       "Baris butir · KH (SIMLAB, Quvera, pencatatan manual)",
+       "ITEM FA",
+       8,
        0,
-       1,
+       46,
        0,
-       2,
-       3
+       54
       ],
       [
-       "Baris butir · KI (SIMLAB, Quvera, pencatatan manual)",
+       "SPJ",
        0,
-       1,
        0,
-       2,
-       3
+       328,
+       0,
+       328
       ],
       [
-       "Baris butir · KT (SIMLAB, Quvera, pencatatan manual)",
-       0,
-       1,
-       0,
-       2,
-       3
-      ],
-      [
-       "Baris butir · semua teknis",
-       0,
-       3,
-       0,
-       6,
-       9
-      ],
-      [
-       "Kartu gap register · fase 1 (dihitung halaman)",
-       0,
-       1,
-       0,
-       0,
-       1
-      ],
-      [
-       "Kartu gap register · fase 2 (dikerjakan di Fase 2)",
+       "ITEM FA lembur (512211/512212)",
+       8,
        0,
        0,
        0,
-       0,
-       0
+       8
       ]
      ]
     },
@@ -930,7 +906,7 @@
     "PERLU_VERIFIKASI": 45
    },
    "dokumen": {
-    "terunggah": 4897,
+    "terunggah": 7352,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
