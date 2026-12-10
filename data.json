@@ -1,10 +1,10 @@
 {
  "bentuk": 9,
- "revision": 12315,
+ "revision": 12320,
  "data": {
   "hari": "Kamis",
   "tanggal": "10-12-2026",
-  "jam": "22.17"
+  "jam": "22.24"
  },
  "basis": {
   "kategori": [
@@ -897,7 +897,7 @@
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
      "terunggah": 88,
-     "baris_indeks": 59
+     "baris_indeks": 60
     },
     "ssot_risiko": null,
     "tenggat": "2026-11-27",
