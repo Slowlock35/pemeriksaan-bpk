@@ -1,10 +1,10 @@
 {
  "bentuk": 9,
- "revision": 12056,
+ "revision": 12060,
  "data": {
   "hari": "Kamis",
   "tanggal": "10-12-2026",
-  "jam": "10.56"
+  "jam": "11.07"
  },
  "basis": {
   "kategori": [
@@ -940,19 +940,19 @@
    "butir": 29,
    "tahap": {
     "diminta": 1,
-    "kerja": 3,
+    "kerja": 2,
     "periksa": 0,
-    "bpk": 25
+    "bpk": 26
    },
    "tinggi": 5,
    "dibaca": true
   },
   "permindok": {
    "butir": 28,
-   "dengan_dokumen": 24,
-   "berkas": 604,
+   "dengan_dokumen": 25,
+   "berkas": 607,
    "belum_diputuskan": 0,
-   "progres_rata": 78
+   "progres_rata": 79
   },
   "gap": {
    "total": {
