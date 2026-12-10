@@ -1,6 +1,6 @@
 {
  "bentuk": 9,
- "revision": 12688,
+ "revision": 12697,
  "fase": [
   {
    "no": 1,
@@ -16,7 +16,7 @@
    "no": 2,
    "nama": "Validasi dan perbaikan",
    "uraian": "penelaahan paket tiap kategori, pemeriksaan isi dan kesesuaian dokumen (pra audit), perbaikan kekurangan, reviu pejabat",
-   "ket": "Gap isi dan eksekusi yang ditunda dari Fase 1 dikerjakan di sini; validator checklist Dede, Sakir, dan Arrow untuk semua belanja 51, 52, 53. PEMILIK 27 Nov 2026 malam: fase 2 DIMULAI 28 Nov 2026. Fokus pengawalan = pra audit / temuan audit internal; unggah dokumen dan perbaikan data tetap boleh. Yang dipra-audit: kesesuaian dokumen dan daftar, simulasi audit, gap yang mengakomodasi risiko temuan administrasi, simulasi nilai temuan potensi TGR (alat KOORD). Temuan pra audit = gap fase 2 di domain kamar; eskalasi via person oleh KOORD satu per satu atas persetujuan pemilik. Prioritas drop point = perjadin (G02 dipercepat: unggah SPJ di daftar SharePoint, update, validasi). Cut-off realisasi 30 Nov 2026 sesuai FA Detail (sampai diterbitkan pemilik: dasar data tetap FA Detail cut-off 19 Nov 2026 07.12). Rujukan:",
+   "ket": "Gap isi dan eksekusi yang ditunda dari Fase 1 dikerjakan di sini; validator checklist Dede, Sakir, dan Arrow untuk semua belanja 51, 52, 53. PEMILIK 27 Nov 2026 malam: fase 2 DIMULAI 28 Nov 2026. Fokus pengawalan = pra audit / temuan audit internal; unggah dokumen dan perbaikan data tetap boleh. Yang dipra-audit: kesesuaian dokumen dan daftar, simulasi audit, gap yang mengakomodasi risiko temuan administrasi, simulasi nilai temuan potensi TGR (alat KOORD). Temuan pra audit = gap fase 2 di domain kamar; eskalasi via person oleh KOORD satu per satu atas persetujuan pemilik. Prioritas drop point = perjadin (G02 dipercepat: unggah SPJ di daftar SharePoint, update, validasi). Cut-off realisasi 30 Nov 2026 sesuai FA Detail (sampai diterbitkan pemilik: dasar data tetap FA Detail cut-off 19 Nov 2026 07.12). Rujukan: TAMBAHAN KOORD 1 atas kata pemilik Jumat 11 Desember 2026 pukul 06.56:26 WITA (ejaan diperbaiki): \"fase 2 akan segera berakhir, kita akan masuk fase pemeriksaan\". Status entri ini tetap ACTIVE karena belum ada kata pemilik bahwa fase 2 telah berakhir. Sisa pekerjaan fase 2 yang masih terbuka menurut register pukul 07.26 WITA (diukur KOORD 1; proyeksi): 28 butir permintaan dokumen - 18 LOLOS pada tiga gerbang, 10 belum (butir 3, 9, 10, 11, 15, 18, 28, 29 belum fase 1; butir 10, 16, dan 17 fase 2 ditahan, dengan butir 16 dan 17 fase 1 LOLOS); gap terbuka (OPEN dan DIPERIKSA) 202: G02 54, G11 29, G03 25, G13 18, G14 13, G01 9, G06 8, G08 8, G10 8, G15 8, G04 5, G05 4, G12 4, KOORD 4, G09 3, G07 2; di antaranya TINGGI 23 (G03 6, G02 5, G11 4, G01 3, G13 3, G04 1, G12 1). Sisa itu ditulis terbuka apa adanya dan dibawa ke fase pemeriksaan.",
    "mulai": "2026-11-28",
    "selesai": "2026-12-04",
    "status": "selesai",
