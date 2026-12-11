@@ -1,10 +1,10 @@
 {
  "bentuk": 10,
- "revision": 13148,
+ "revision": 13149,
  "data": {
   "hari": "Jumat",
   "tanggal": "11-12-2026",
-  "jam": "22.50"
+  "jam": "22.56"
  },
  "basis": {
   "kategori": [
@@ -753,7 +753,7 @@
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
      "terunggah": 103,
-     "baris_indeks": 100
+     "baris_indeks": 103
     },
     "ssot_risiko": {
      "berkas": "SSOT_G12_PNBP_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
