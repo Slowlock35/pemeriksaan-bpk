@@ -1,10 +1,10 @@
 {
  "bentuk": 10,
- "revision": 13159,
+ "revision": 13164,
  "data": {
   "hari": "Jumat",
   "tanggal": "11-12-2026",
-  "jam": "23.26"
+  "jam": "23.47"
  },
  "basis": {
   "kategori": [
@@ -372,7 +372,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 245,
+     "terunggah": 223,
      "baris_indeks": 207
     },
     "ssot_risiko": {
@@ -882,8 +882,8 @@
     },
     "tenggat": "2026-11-27",
     "gap": {
-     "TINGGI": 0,
-     "SEDANG": 10,
+     "TINGGI": 1,
+     "SEDANG": 9,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 3
     }
@@ -924,13 +924,13 @@
    },
    "tenggat_berikut": {},
    "gap": {
-    "TINGGI": 23,
-    "SEDANG": 128,
+    "TINGGI": 24,
+    "SEDANG": 127,
     "RENDAH": 6,
     "PERLU_VERIFIKASI": 47
    },
    "dokumen": {
-    "terunggah": 5210,
+    "terunggah": 5188,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
@@ -1120,8 +1120,8 @@
      "keluaran": "Gap terbuka, bukti pendukung, eskalasi dan klarifikasi.",
      "fakta": {
       "gap": {
-       "TINGGI": 23,
-       "SEDANG": 128,
+       "TINGGI": 24,
+       "SEDANG": 127,
        "RENDAH": 6,
        "PERLU_VERIFIKASI": 47
       }
@@ -1206,7 +1206,7 @@
    "belum_siap": {
     "butir": 17,
     "total": 36,
-    "gap_tinggi": 23
+    "gap_tinggi": 24
    },
    "naskah": {
     "nama": "Handout_Kesiapan_Pemeriksaan_BPK_2026.pdf",
@@ -1225,7 +1225,7 @@
     "periksa": 0,
     "bpk": 27
    },
-   "tinggi": 4,
+   "tinggi": 5,
    "dibaca": true
   },
   "permindok": {
@@ -1237,8 +1237,8 @@
   },
   "gap": {
    "total": {
-    "TINGGI": 23,
-    "SEDANG": 128,
+    "TINGGI": 24,
+    "SEDANG": 127,
     "RENDAH": 6,
     "PERLU_VERIFIKASI": 47
    },
@@ -1298,8 +1298,8 @@
      "PERLU_VERIFIKASI": 11
     },
     "G14": {
-     "TINGGI": 0,
-     "SEDANG": 10,
+     "TINGGI": 1,
+     "SEDANG": 9,
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 3
     },
