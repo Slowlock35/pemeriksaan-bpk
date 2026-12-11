@@ -1,7 +1,7 @@
 /* Monitoring Evaluasi Pemeriksaan BPK — gaya halaman (View).
  * Tema terang navy dan teal, tanpa CDN, huruf sistem.
  * Urutan bagian: dasar · kepala dan tab · ikon · kartu dan status · ringkasan · lini masa ·
- * gap · unggah · tindak lanjut · kaki · responsif.
+ * gap · unggah · tindak lanjut · jalur · kesiapan pemeriksaan langsung · kaki · responsif.
  * Responsif: ≤980px kisi menyempit · ≤900px tab menjadi bilah bawah · ≤640px tabel menjadi kartu. */
 :root {
   --navy: #0f2a43;
@@ -451,6 +451,75 @@ main { margin-top: 24px; min-height: 60vh; }
 .jalur__bagian { margin-top: 14px; }
 @media (max-width: 980px) { .jalur { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .jalur { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- kesiapan pemeriksaan langsung: bagian di awal tab Ringkasan (modul kesiapan) ---------- */
+.kesiapan {
+  background: var(--kartu); border: 1px solid var(--garis); border-left: 5px solid var(--navy);
+  border-radius: 12px; box-shadow: var(--bayang); padding: 16px 18px 14px; margin: 12px 0 8px;
+}
+.kesiapan > * { min-width: 0; overflow-wrap: anywhere; }
+.kesiapan .judul-bagian { margin: 0 0 8px; font-size: 17.5px; }
+.kesiapan__rentang { margin: 0 0 14px; font-size: 15px; color: var(--tinta-2); line-height: 1.6; }
+.kesiapan__rentang > .ikon { width: 16px; height: 16px; color: var(--teal); vertical-align: -3px; margin-right: 4px; }
+.kesiapan__rentang strong { color: var(--navy); }
+
+/* keadaan sekarang: empat angka fakta (hitungan, bukan persen) */
+.kesiapan__fakta { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 0 0 14px; }
+.kesiapan__fakta-item { background: var(--kertas); border-radius: 10px; padding: 10px 12px; }
+.kesiapan__fakta-item dt { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--redup); }
+.kesiapan__fakta-item dd { margin: 0; }
+.kesiapan__nilai { margin-top: 3px !important; font-size: 16.5px; font-weight: 750; color: var(--navy); font-variant-numeric: tabular-nums; line-height: 1.3; }
+.kesiapan__cat { margin-top: 3px !important; font-size: 12.5px; color: var(--tinta-2); line-height: 1.45; }
+
+/* lipatan asli peramban: judul + penanda; panah menunjukkan terbuka atau tertutup (bukan warna saja) */
+.kesiapan__lipat { border-top: 1px solid var(--garis); }
+.kesiapan__ringkas { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 11px 2px; cursor: pointer; list-style: none; }
+.kesiapan__ringkas::-webkit-details-marker { display: none; }
+.kesiapan__ringkas-judul { font-weight: 700; font-size: 15px; color: var(--navy); }
+.kesiapan__ringkas-judul::before { content: "▸"; display: inline-block; width: 1.1em; color: var(--teal-kuat); }
+.kesiapan__lipat[open] .kesiapan__ringkas-judul::before { content: "▾"; }
+.kesiapan__ringkas:hover .kesiapan__ringkas-judul { color: var(--teal-kuat); }
+.kesiapan__ringkas:focus-visible { outline: 3px solid var(--emas); outline-offset: 2px; border-radius: 6px; }
+.kesiapan__ringkas-penanda { font-size: 13px; color: var(--tinta-2); font-variant-numeric: tabular-nums; }
+.kesiapan__badan { padding: 2px 2px 14px; }
+.kesiapan__badan > .kosong { margin: 2px 0 12px; }
+.kesiapan__kalimat { margin: 0 0 10px; font-size: 14.5px; color: var(--tinta-2); }
+.kesiapan__badan .kesiapan__catatan { margin: 0 0 10px; }
+.kesiapan__badan .tabel-gulir + .kesiapan__catatan { margin-top: 12px; }
+.kesiapan__belum { color: var(--redup); font-style: italic; }
+.kesiapan__fakta-baris { color: var(--tinta-2); font-variant-numeric: tabular-nums; }
+.kesiapan__nama { font-weight: 650; color: var(--tinta); }
+
+/* tabel di dalam bagian lebih ringkas daripada tabel kemajuan; di ponsel tetap menjadi kartu (aturan .tabel) */
+.kesiapan .tabel { min-width: 640px; font-size: 13.5px; }
+.kesiapan .tabel th, .kesiapan .tabel td { padding: 9px 12px; }
+.kesiapan .tabel-gulir { box-shadow: none; }
+
+.kesiapan__gap { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.kesiapan__gap > li {
+  display: flex; align-items: flex-start; gap: 10px; background: var(--kartu); border: 1px solid var(--garis);
+  border-radius: 10px; padding: 9px 12px; font-size: 14px; color: var(--tinta-2); line-height: 1.5;
+}
+.kesiapan__gap > li > .status { flex: none; margin-top: 1px; }
+.kesiapan__kelompok { margin: 14px 0 4px; font-size: 14.5px; color: var(--navy); }
+.kesiapan__kelompok:first-child { margin-top: 4px; }
+.kesiapan__kelompok-hitung { font-weight: 500; color: var(--redup); font-size: 13px; }
+.kesiapan__indikator { list-style: none; margin: 0; padding: 0; }
+.kesiapan__indikator > li {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 7px 2px;
+  border-bottom: 1px dashed var(--garis); font-size: 14px; color: var(--tinta-2);
+}
+.kesiapan__indikator > li:last-child { border-bottom: 0; }
+.kesiapan__indikator > li > .status { flex: none; }
+.kesiapan__sumber { margin-top: 6px; padding-top: 10px; border-top: 1px solid var(--garis); }
+
+@media (max-width: 980px) { .kesiapan__fakta { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .kesiapan { padding: 14px 12px 12px; }
+  .kesiapan__rentang .status { white-space: normal; }
+  .kesiapan .tabel { min-width: 0; }
+}
+@media (max-width: 380px) { .kesiapan__fakta { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---------- kaki halaman ---------- */
 .bawah { padding: 32px 0 40px; color: var(--redup); font-size: 13.5px; }

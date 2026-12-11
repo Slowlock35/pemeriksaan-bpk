@@ -1,5 +1,5 @@
 {
- "bentuk": 9,
+ "bentuk": 10,
  "revision": 12822,
  "data": {
   "hari": "Jumat",
@@ -934,6 +934,287 @@
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
+   }
+  },
+  "kesiapan": {
+   "pemeriksaan": {
+    "ada": true,
+    "mulai": "2026-12-14",
+    "sampai": "2026-12-19",
+    "resmi": false
+   },
+   "checklist": {
+    "terpasang": true,
+    "siap": 0,
+    "total": 16,
+    "per_kelompok": [
+     {
+      "kelompok": "Personel",
+      "siap": 0,
+      "total": 4
+     },
+     {
+      "kelompok": "Pemeriksaan fisik",
+      "siap": 0,
+      "total": 4
+     },
+     {
+      "kelompok": "Sistem dan fasilitas",
+      "siap": 0,
+      "total": 4
+     },
+     {
+      "kelompok": "Pengendalian risiko",
+      "siap": 0,
+      "total": 4
+     }
+    ],
+    "indikator": [
+     {
+      "no": 1,
+      "kelompok": "Personel",
+      "teks": "PIC utama memahami objek dan perannya.",
+      "status": "BELUM"
+     },
+     {
+      "no": 2,
+      "kelompok": "Personel",
+      "teks": "Personel utama dan pengganti tersedia.",
+      "status": "BELUM"
+     },
+     {
+      "no": 3,
+      "kelompok": "Personel",
+      "teks": "Pelaksana langsung dapat dihubungi.",
+      "status": "BELUM"
+     },
+     {
+      "no": 4,
+      "kelompok": "Personel",
+      "teks": "Simulasi wawancara telah dilakukan.",
+      "status": "BELUM"
+     },
+     {
+      "no": 5,
+      "kelompok": "Pemeriksaan fisik",
+      "teks": "Lokasi dan identitas aset diketahui.",
+      "status": "BELUM"
+     },
+     {
+      "no": 6,
+      "kelompok": "Pemeriksaan fisik",
+      "teks": "Peralatan siap diuji sesuai SOP.",
+      "status": "BELUM"
+     },
+     {
+      "no": 7,
+      "kelompok": "Pemeriksaan fisik",
+      "teks": "Petugas teknis siap mendampingi.",
+      "status": "BELUM"
+     },
+     {
+      "no": 8,
+      "kelompok": "Pemeriksaan fisik",
+      "teks": "Akses Satpel dan objek tersedia.",
+      "status": "BELUM"
+     },
+     {
+      "no": 9,
+      "kelompok": "Sistem dan fasilitas",
+      "teks": "Ruang pemeriksaan siap.",
+      "status": "BELUM"
+     },
+     {
+      "no": 10,
+      "kelompok": "Sistem dan fasilitas",
+      "teks": "Akses sistem melalui petugas berwenang siap.",
+      "status": "BELUM"
+     },
+     {
+      "no": 11,
+      "kelompok": "Sistem dan fasilitas",
+      "teks": "Dokumen sumber/asli dapat ditelusuri.",
+      "status": "BELUM"
+     },
+     {
+      "no": 12,
+      "kelompok": "Sistem dan fasilitas",
+      "teks": "Kanal koordinasi dan register aktif.",
+      "status": "BELUM"
+     },
+     {
+      "no": 13,
+      "kelompok": "Pengendalian risiko",
+      "teks": "Gap pra-audit terpetakan.",
+      "status": "BELUM"
+     },
+     {
+      "no": 14,
+      "kelompok": "Pengendalian risiko",
+      "teks": "Isu terbuka diketahui pimpinan.",
+      "status": "BELUM"
+     },
+     {
+      "no": 15,
+      "kelompok": "Pengendalian risiko",
+      "teks": "Mekanisme klarifikasi dan eskalasi jelas.",
+      "status": "BELUM"
+     },
+     {
+      "no": 16,
+      "kelompok": "Pengendalian risiko",
+      "teks": "PIC, tenggat, status dan bukti tanggapan tercatat.",
+      "status": "BELUM"
+     }
+    ]
+   },
+   "dimensi": [
+    {
+     "nama": "Dokumen",
+     "keluaran": "Akses dokumen asli, sumber dan jejak versi.",
+     "fakta": {
+      "butir_lolos": {
+       "n": 18,
+       "total": 28
+      },
+      "bukti_terverifikasi": {
+       "n": 2049,
+       "total": 3477
+      }
+     }
+    },
+    {
+     "nama": "Personel",
+     "keluaran": "PIC, PJ, user, pelaksana dan pengganti siap dihubungi.",
+     "fakta": {
+      "butir_ber_pj": {
+       "n": 28,
+       "total": 28
+      }
+     }
+    },
+    {
+     "nama": "Substansi",
+     "keluaran": "Kronologi, dasar keputusan, pelaksanaan, hasil dan manfaat.",
+     "fakta": null
+    },
+    {
+     "nama": "Fisik",
+     "keluaran": "Lokasi, identitas, kondisi, fungsi dan hasil pekerjaan.",
+     "fakta": null
+    },
+    {
+     "nama": "Respons",
+     "keluaran": "Jawaban tenang, tepat, faktual dan dapat diuji.",
+     "fakta": null
+    },
+    {
+     "nama": "Koordinasi",
+     "keluaran": "Register permintaan, PIC, tenggat, status, bukti penyampaian.",
+     "fakta": {
+      "entri_permintaan": 28
+     }
+    },
+    {
+     "nama": "Risiko",
+     "keluaran": "Gap terbuka, bukti pendukung, eskalasi dan klarifikasi.",
+     "fakta": {
+      "gap": {
+       "TINGGI": 23,
+       "SEDANG": 128,
+       "RENDAH": 6,
+       "PERLU_VERIFIKASI": 47
+      }
+     }
+    }
+   ],
+   "peran": [
+    {
+     "peran": "Kepala Balai / KPA",
+     "harus": "Kebijakan, prioritas, pengendalian internal, kinerja dan risiko.",
+     "terpetakan": true,
+     "sebab": null
+    },
+    {
+     "peran": "KTU / koordinator",
+     "harus": "Ketersediaan personel, koordinasi, register dan eskalasi.",
+     "terpetakan": true,
+     "sebab": null
+    },
+    {
+     "peran": "PPK",
+     "harus": "Kebutuhan, metode, kontrak, kewajaran harga, prestasi, pembayaran.",
+     "terpetakan": true,
+     "sebab": null
+    },
+    {
+     "peran": "PPSPM",
+     "harus": "Pengujian tagihan dan penerbitan SPM.",
+     "terpetakan": true,
+     "sebab": null
+    },
+    {
+     "peran": "Bendahara",
+     "harus": "Kas, pembayaran, pertanggungjawaban, pajak dan rekonsiliasi.",
+     "terpetakan": true,
+     "sebab": null
+    },
+    {
+     "peran": "Perencanaan",
+     "harus": "DIPA/POK, revisi, realisasi dan capaian output.",
+     "terpetakan": false,
+     "sebab": "tidak_ada"
+    },
+    {
+     "peran": "Pejabat Pengadaan",
+     "harus": "Pemilihan, evaluasi, negosiasi dan kewajaran harga.",
+     "terpetakan": false,
+     "sebab": "tidak_ada"
+    },
+    {
+     "peran": "Katim KH / KI / KT",
+     "harus": "Urgensi, kegiatan teknis, hasil dan manfaat.",
+     "terpetakan": true,
+     "sebab": null
+    },
+    {
+     "peran": "PJ lab / user",
+     "harus": "Spesifikasi, fungsi, kebutuhan, pemanfaatan dan kendala alat.",
+     "terpetakan": true,
+     "sebab": null
+    },
+    {
+     "peran": "Pengelola BMN",
+     "harus": "Lokasi, kondisi, pencatatan, identitas dan pengguna aset.",
+     "terpetakan": false,
+     "sebab": "tidak_ada"
+    },
+    {
+     "peran": "PJ Satpel / pelaksana",
+     "harus": "Akses objek, fakta kegiatan, waktu, lokasi, pekerjaan, hasil.",
+     "terpetakan": false,
+     "sebab": "tidak_ada"
+    },
+    {
+     "peran": "PIC data / operator",
+     "harus": "Akses sistem, dokumen sumber dan penelusuran bukti.",
+     "terpetakan": false,
+     "sebab": "tidak_ada"
+    }
+   ],
+   "catatan_peran": "Usulan pembagian kesiapan internal. Penetapan peran formal mengikuti kewenangan dan surat penugasan yang berlaku.",
+   "belum_siap": {
+    "butir": 10,
+    "total": 28,
+    "gap_tinggi": 23
+   },
+   "naskah": {
+    "nama": "Handout_Kesiapan_Pemeriksaan_BPK_2026.pdf",
+    "halaman": {
+     "dimensi": 1,
+     "peran": 2,
+     "indikator": 6
+    }
    }
   },
   "jalur": {

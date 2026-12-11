@@ -24,8 +24,9 @@
   var STATE_SIMPAN = "halaman-bpk.state";    // mode login Gmail: penanda acak tautan masuk Google pada tab ini (diperiksa saat kembali)
   /* Versi bentuk data yang dipahami skrip ini. Harus sama dengan page_modul.BENTUK (Python):
      peramban menyimpan skrip lama, dan skrip lama yang menerima data bentuk baru tampil kacau.
-     9 (6 Desember 2026): modul `jalur` — papan pipeline permintaan BPK. */
-  var BENTUK = 9;
+     9 (6 Desember 2026): modul `jalur` — papan pipeline permintaan BPK.
+     10 (11 Desember 2026): modul `kesiapan` — bagian "Kesiapan pemeriksaan langsung" di awal tab Ringkasan. */
+  var BENTUK = 10;
   var TINGKAT = ["TINGGI", "SEDANG", "RENDAH", "PERLU_VERIFIKASI"];
   var BULAN = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
 
@@ -395,6 +396,7 @@
   /* ---------- halaman (Controller) ---------- */
   var H = window.Halaman = {
     modul: [],                                   // modul yang mendaftarkan diri, urutan = urutan tab
+    bagian: [],                                  // modul yang menempel pada tab modul lain (bukan tab)
     keadaan: { data: null, linimasa: null, kunci: null },
     /* alat bantu untuk modul */
     el: el, ikon: ikon, ribuan: ribuan, tgl: tgl, label: label, judul: judul, kosong: kosong, sel: sel,
@@ -402,6 +404,8 @@
     rincianGap: rincianGap, namaKategori: namaKategori, nadaKesiapan: nadaKesiapan, teksDokumen: teksDokumen, pecahRingkasan: pecahRingkasan,
     tingkat: TINGKAT,
     daftar: function (m) { H.modul.push(m); return m; },
+    /* bagian = {id, tab: modul tempat menempel, awal: di awal tab itu, render(H, elemen)} */
+    daftarBagian: function (b) { H.bagian.push(b); return b; },
     blok: function (id) { return ((H.keadaan.data && H.keadaan.data.modul) || {})[id] || {}; },
     kunci: function (id) { return ((H.keadaan.kunci && H.keadaan.kunci.modul) || {})[id] || null; },
     kategori: function () { return ((H.keadaan.data && H.keadaan.data.basis) || {}).kategori || []; }
@@ -445,6 +449,25 @@
     return t + (d.baris_indeks ? " · INDEKS " + ribuan(d.baris_indeks) + " baris" : " · INDEKS belum memuat daftar");
   }
 
+  /* Bagian = modul yang menempel pada tab modul lain (bukan tab baru). Dirender setelah tab itu dirender, dengan
+     perangkap galat sendiri: gagal merender satu bagian tidak menjatuhkan tab lain maupun isi tab tempatnya menempel. */
+  function renderBagian(m, panel) {
+    H.bagian.forEach(function (b) {
+      if (b.tab !== m.id) return;
+      var kotak = el("section", "bagian bagian--" + b.id);
+      kotak.id = "bagian-" + b.id;
+      try {
+        b.render(H, kotak);
+      } catch (e) {
+        console.error("bagian " + b.id + ":", e);
+        kotak.textContent = "";
+        kotak.appendChild(kosong("Bagian ini belum dapat ditampilkan. Muat ulang halaman; bila tetap, " +
+          "sampaikan ke koordinator.", "lingkaran-seru"));
+      }
+      panel.insertBefore(kotak, b.awal ? panel.firstChild : null);
+    });
+  }
+
   function renderSemua() {
     renderKepala();
     H.modul.forEach(function (m) {
@@ -458,6 +481,7 @@
         panel.appendChild(kosong("Bagian ini belum dapat ditampilkan. Muat ulang halaman; bila tetap, " +
           "sampaikan ke koordinator.", "lingkaran-seru"));
       }
+      renderBagian(m, panel);
       var l = document.getElementById("titik-" + m.id);
       if (l) {
         var n = m.lencana ? (m.lencana() || 0) : 0;
