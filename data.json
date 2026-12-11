@@ -1,10 +1,10 @@
 {
  "bentuk": 10,
- "revision": 12965,
+ "revision": 13015,
  "data": {
   "hari": "Jumat",
   "tanggal": "11-12-2026",
-  "jam": "20.10"
+  "jam": "20.21"
  },
  "basis": {
   "kategori": [
@@ -688,7 +688,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 1756,
+     "terunggah": 1757,
      "baris_indeks": 4565
     },
     "ssot_risiko": {
@@ -930,7 +930,7 @@
     "PERLU_VERIFIKASI": 47
    },
    "dokumen": {
-    "terunggah": 5186,
+    "terunggah": 5187,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
@@ -1074,12 +1074,12 @@
      "keluaran": "Akses dokumen asli, sumber dan jejak versi.",
      "fakta": {
       "butir_lolos": {
-       "n": 18,
+       "n": 19,
        "total": 28
       },
       "bukti_terverifikasi": {
-       "n": 2066,
-       "total": 3497
+       "n": 2089,
+       "total": 3520
       }
      }
     },
@@ -1204,7 +1204,7 @@
    ],
    "catatan_peran": "Usulan pembagian kesiapan internal. Penetapan peran formal mengikuti kewenangan dan surat penugasan yang berlaku.",
    "belum_siap": {
-    "butir": 10,
+    "butir": 9,
     "total": 28,
     "gap_tinggi": 23
    },
@@ -1222,18 +1222,18 @@
    "tahap": {
     "diminta": 0,
     "kerja": 2,
-    "periksa": 1,
-    "bpk": 26
+    "periksa": 0,
+    "bpk": 27
    },
    "tinggi": 4,
    "dibaca": true
   },
   "permindok": {
    "butir": 28,
-   "dengan_dokumen": 25,
-   "berkas": 708,
+   "dengan_dokumen": 26,
+   "berkas": 710,
    "belum_diputuskan": 0,
-   "progres_rata": 81
+   "progres_rata": 82
   },
   "gap": {
    "total": {
