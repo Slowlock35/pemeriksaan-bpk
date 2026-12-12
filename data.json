@@ -1,10 +1,10 @@
 {
  "bentuk": 10,
- "revision": 13682,
+ "revision": 13691,
  "data": {
   "hari": "Sabtu",
   "tanggal": "12-12-2026",
-  "jam": "22.14"
+  "jam": "22.28"
  },
  "basis": {
   "kategori": [
@@ -793,7 +793,7 @@
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
      "terunggah": 619,
-     "baris_indeks": 1892
+     "baris_indeks": 1933
     },
     "ssot_risiko": {
      "berkas": "SSOT_G13_BELANJA51_GAP-RISIKO_2026_SULUT-690893_v50.xlsx",
@@ -1074,12 +1074,12 @@
      "keluaran": "Akses dokumen asli, sumber dan jejak versi.",
      "fakta": {
       "butir_lolos": {
-       "n": 22,
+       "n": 23,
        "total": 36
       },
       "bukti_terverifikasi": {
-       "n": 2187,
-       "total": 3597
+       "n": 2188,
+       "total": 3598
       }
      }
     },
@@ -1204,7 +1204,7 @@
    ],
    "catatan_peran": "Usulan pembagian kesiapan internal. Penetapan peran formal mengikuti kewenangan dan surat penugasan yang berlaku.",
    "belum_siap": {
-    "butir": 14,
+    "butir": 13,
     "total": 36,
     "gap_tinggi": 27
    },
@@ -1222,18 +1222,18 @@
    "tahap": {
     "diminta": 1,
     "kerja": 3,
-    "periksa": 3,
-    "bpk": 30
+    "periksa": 2,
+    "bpk": 31
    },
    "tinggi": 6,
    "dibaca": true
   },
   "permindok": {
    "butir": 36,
-   "dengan_dokumen": 29,
-   "berkas": 751,
+   "dengan_dokumen": 30,
+   "berkas": 753,
    "belum_diputuskan": 8,
-   "progres_rata": 77
+   "progres_rata": 78
   },
   "gap": {
    "total": {
