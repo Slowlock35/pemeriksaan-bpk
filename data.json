@@ -1,10 +1,10 @@
 {
  "bentuk": 10,
- "revision": 13675,
+ "revision": 13682,
  "data": {
   "hari": "Sabtu",
   "tanggal": "12-12-2026",
-  "jam": "21.31"
+  "jam": "22.14"
  },
  "basis": {
   "kategori": [
@@ -1074,7 +1074,7 @@
      "keluaran": "Akses dokumen asli, sumber dan jejak versi.",
      "fakta": {
       "butir_lolos": {
-       "n": 19,
+       "n": 22,
        "total": 36
       },
       "bukti_terverifikasi": {
@@ -1204,7 +1204,7 @@
    ],
    "catatan_peran": "Usulan pembagian kesiapan internal. Penetapan peran formal mengikuti kewenangan dan surat penugasan yang berlaku.",
    "belum_siap": {
-    "butir": 17,
+    "butir": 14,
     "total": 36,
     "gap_tinggi": 27
    },
@@ -1222,18 +1222,18 @@
    "tahap": {
     "diminta": 1,
     "kerja": 3,
-    "periksa": 6,
-    "bpk": 27
+    "periksa": 3,
+    "bpk": 30
    },
    "tinggi": 6,
    "dibaca": true
   },
   "permindok": {
    "butir": 36,
-   "dengan_dokumen": 26,
-   "berkas": 709,
+   "dengan_dokumen": 29,
+   "berkas": 751,
    "belum_diputuskan": 8,
-   "progres_rata": 73
+   "progres_rata": 77
   },
   "gap": {
    "total": {
