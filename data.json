@@ -1,10 +1,10 @@
 {
  "bentuk": 10,
- "revision": 13791,
+ "revision": 13792,
  "data": {
   "hari": "Minggu",
   "tanggal": "13-12-2026",
-  "jam": "00.38"
+  "jam": "00.41"
  },
  "basis": {
   "kategori": [
@@ -152,7 +152,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 494,
+     "terunggah": 502,
      "baris_indeks": 195
     },
     "ssot_risiko": {
@@ -372,7 +372,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 223,
+     "terunggah": 245,
      "baris_indeks": 207
     },
     "ssot_risiko": {
@@ -930,7 +930,7 @@
     "PERLU_VERIFIKASI": 48
    },
    "dokumen": {
-    "terunggah": 5256,
+    "terunggah": 5286,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
@@ -1231,7 +1231,7 @@
   "permindok": {
    "butir": 36,
    "dengan_dokumen": 32,
-   "berkas": 786,
+   "berkas": 789,
    "belum_diputuskan": 8,
    "progres_rata": 79
   },
