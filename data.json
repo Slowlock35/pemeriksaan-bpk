@@ -1,10 +1,10 @@
 {
  "bentuk": 10,
- "revision": 13243,
+ "revision": 13244,
  "data": {
   "hari": "Sabtu",
   "tanggal": "12-12-2026",
-  "jam": "00.29"
+  "jam": "13.08"
  },
  "basis": {
   "kategori": [
@@ -16,70 +16,10 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 72,
-     "baris_indeks": 171
+     "terunggah": 0,
+     "baris_indeks": 206
     },
-    "ssot_risiko": {
-     "berkas": "SSOT_G01_PEMELIHARAAN_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
-     "baris": [
-      [
-       "ITEM FA · item terpakai per cut-off FA Detail",
-       15,
-       0,
-       0,
-       0,
-       17
-      ],
-      [
-       "SPJ · lingkup G01",
-       0,
-       0,
-       172,
-       0,
-       172
-      ],
-      [
-       "PAKET KONTRAK · format referensi BPK",
-       0,
-       0,
-       7,
-       1,
-       8
-      ],
-      [
-       "KEADAAN ITEM · BELUM ADA SPJ TERHUBUNG",
-       9,
-       0,
-       0,
-       0,
-       9
-      ],
-      [
-       "KEADAAN ITEM · LAMPIRAN BELUM ADA",
-       6,
-       0,
-       0,
-       0,
-       6
-      ],
-      [
-       "KEADAAN ITEM · TERKOVER",
-       0,
-       0,
-       0,
-       0,
-       2
-      ],
-      [
-       "KEADAAN ITEM · TIDAK TERPAKAI",
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     ]
-    },
+    "ssot_risiko": null,
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 3,
@@ -96,46 +36,10 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 1301,
-     "baris_indeks": 1536
+     "terunggah": 0,
+     "baris_indeks": 351
     },
-    "ssot_risiko": {
-     "berkas": "SSOT_G02_PERJADIN_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
-     "baris": [
-      [
-       "KH",
-       0,
-       null,
-       152,
-       null,
-       152
-      ],
-      [
-       "KI",
-       0,
-       null,
-       30,
-       null,
-       30
-      ],
-      [
-       "KT",
-       0,
-       null,
-       256,
-       null,
-       256
-      ],
-      [
-       "Umum",
-       0,
-       null,
-       106,
-       null,
-       106
-      ]
-     ]
-    },
+    "ssot_risiko": null,
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 5,
@@ -152,78 +56,10 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 439,
+     "terunggah": 0,
      "baris_indeks": 195
     },
-    "ssot_risiko": {
-     "berkas": "SSOT_G03_PENGADAAN_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
-     "baris": [
-      [
-       "PERMINTAAN BPK · No. 1",
-       2,
-       0,
-       4,
-       1,
-       7
-      ],
-      [
-       "PERMINTAAN BPK · No. 3",
-       19,
-       3,
-       38,
-       55,
-       115
-      ],
-      [
-       "PERMINTAAN BPK · No. 12",
-       19,
-       3,
-       38,
-       55,
-       115
-      ],
-      [
-       "PERMINTAAN BPK · No. 15",
-       1,
-       0,
-       2,
-       0,
-       3
-      ],
-      [
-       "METODE · E-Purchasing",
-       15,
-       2,
-       38,
-       35,
-       90
-      ],
-      [
-       "METODE · Dikecualikan",
-       3,
-       0,
-       0,
-       10,
-       13
-      ],
-      [
-       "METODE · Pengadaan Langsung",
-       1,
-       0,
-       0,
-       6,
-       7
-      ],
-      [
-       "METODE · Swakelola",
-       0,
-       1,
-       0,
-       4,
-       5
-      ]
-     ]
-    },
+    "ssot_risiko": null,
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 8,
@@ -240,30 +76,10 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 13,
-     "baris_indeks": 34
+     "terunggah": 0,
+     "baris_indeks": 29
     },
-    "ssot_risiko": {
-     "berkas": "SSOT_G04_PENGAWASAN_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
-     "baris": [
-      [
-       "SPJ — TINGGI",
-       0,
-       null,
-       null,
-       null,
-       null
-      ],
-      [
-       "Item FA per cut-off — TINGGI",
-       25,
-       null,
-       null,
-       null,
-       null
-      ]
-     ]
-    },
+    "ssot_risiko": null,
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 1,
@@ -280,62 +96,10 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 211,
-     "baris_indeks": 13
+     "terunggah": 0,
+     "baris_indeks": 0
     },
-    "ssot_risiko": {
-     "berkas": "SSOT_G05_BACKUP-SIMLAB-QUVERA_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
-     "baris": [
-      [
-       "Baris butir · KH (SIMLAB, Quvera, pencatatan manual)",
-       0,
-       1,
-       0,
-       2,
-       3
-      ],
-      [
-       "Baris butir · KI (SIMLAB, Quvera, pencatatan manual)",
-       0,
-       1,
-       0,
-       2,
-       3
-      ],
-      [
-       "Baris butir · KT (SIMLAB, Quvera, pencatatan manual)",
-       0,
-       1,
-       0,
-       2,
-       3
-      ],
-      [
-       "Baris butir · semua teknis",
-       0,
-       3,
-       0,
-       6,
-       9
-      ],
-      [
-       "Kartu gap register · fase 1 (dihitung halaman)",
-       0,
-       1,
-       0,
-       0,
-       1
-      ],
-      [
-       "Kartu gap register · fase 2 (dikerjakan di Fase 2)",
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     ]
-    },
+    "ssot_risiko": null,
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 0,
@@ -352,8 +116,8 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 9,
-     "baris_indeks": 12
+     "terunggah": 0,
+     "baris_indeks": 0
     },
     "ssot_risiko": null,
     "tenggat": "2026-11-27",
@@ -372,30 +136,10 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 245,
-     "baris_indeks": 207
+     "terunggah": 0,
+     "baris_indeks": 0
     },
-    "ssot_risiko": {
-     "berkas": "SSOT_G07_REGISTER-LAB_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
-     "baris": [
-      [
-       "REGISTER & HASIL UJI · keberadaan berkas di kamar (fase 1)",
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      [
-       "PENCOCOKAN & KONFIRMASI · dikerjakan di Fase 2 Validasi dan Perbaikan",
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     ]
-    },
+    "ssot_risiko": null,
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 0,
@@ -412,7 +156,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 16,
+     "terunggah": 0,
      "baris_indeks": 148
     },
     "ssot_risiko": {
@@ -460,10 +204,70 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 103,
+     "terunggah": 0,
      "baris_indeks": 110
     },
-    "ssot_risiko": null,
+    "ssot_risiko": {
+     "berkas": "SSOT_G09_AUDITPENILAIAN_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
+     "baris": [
+      [
+       "Kamar KI — dokumen penilaian IKI belum ada di folder kerja (fase 1)",
+       0,
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       "Kamar KT — dokumen penilaian IKT belum ada di folder kerja (fase 1)",
+       0,
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       "Kelengkapan KH — surat tugas terpisah/versi berttd bila ada (fase 1)",
+       0,
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       "Periode/tahun permintaan No. 10 dan No. 13 belum ditetapkan (fase 2)",
+       0,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       "Maksud No. 13 vs No. 10 belum terbukti ekuivalen (fase 2)",
+       0,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       "Tahun tanda tangan laporan IKH SOW tertulis 2025 — indikasi salah ketik (fase 2)",
+       0,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       "Masa berlaku SK KEP-688/2026 PT Hartman tidak terbaca pada salinan (fase 2)",
+       0,
+       0,
+       0,
+       1,
+       1
+      ]
+     ]
+    },
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 0,
@@ -480,25 +284,17 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 56,
-     "baris_indeks": 56
+     "terunggah": 0,
+     "baris_indeks": 3
     },
     "ssot_risiko": {
      "berkas": "SSOT_G10_REKOMENDASI_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
      "baris": [
       [
-       "BIDANG · BELUM_DIPILAH",
-       0,
-       0,
-       0,
-       31,
-       31
-      ],
-      [
        "BIDANG · KH",
        0,
-       4,
-       16,
+       8,
+       12,
        1,
        21
       ],
@@ -513,10 +309,10 @@
       [
        "BIDANG · KT",
        0,
-       18,
-       54,
-       19,
-       91
+       1,
+       0,
+       1,
+       2
       ],
       [
        "BIDANG · LINTAS",
@@ -530,41 +326,41 @@
        "JENIS · BARIS_INDEKS",
        0,
        0,
-       22,
+       4,
        0,
-       22
-      ],
-      [
-       "JENIS · BERKAS_BELUM_DIBACA",
-       0,
-       0,
-       0,
-       31,
-       31
+       4
       ],
       [
        "JENIS · BUKTI_PENYAMPAIAN",
        0,
-       22,
+       4,
        0,
        0,
-       22
+       4
       ],
       [
        "JENIS · DASAR_PENILAIAN",
        0,
        0,
        4,
-       18,
-       22
+       0,
+       4
       ],
       [
        "JENIS · DOK_REKOMENDASI",
        0,
-       1,
-       22,
+       2,
+       4,
        0,
-       23
+       6
+      ],
+      [
+       "JENIS · KOLOM_INDEKS",
+       0,
+       1,
+       0,
+       0,
+       1
       ],
       [
        "JENIS · KONFIRMASI_KELENGKAPAN",
@@ -583,20 +379,20 @@
        1
       ],
       [
-       "JENIS · REGISTER_LAIN",
+       "JENIS · PERIODE",
+       0,
+       0,
        0,
        1,
-       0,
-       1,
-       2
+       1
       ],
       [
        "JENIS · TAUTAN_STATUS_INDEKS",
        0,
+       4,
        0,
-       22,
        0,
-       22
+       4
       ],
       [
        "JENIS · TELAAH_ISI",
@@ -607,20 +403,12 @@
        1
       ],
       [
-       "REGISTER · DIPERIKSA / PERLU_VERIFIKASI / fase 2",
-       0,
-       0,
-       0,
-       0,
-       1
-      ],
-      [
        "REGISTER · DITUTUP / SEDANG / fase 1",
        0,
        0,
        0,
        0,
-       2
+       1
       ],
       [
        "REGISTER · OPEN / PERLU_VERIFIKASI / fase 1",
@@ -636,7 +424,7 @@
        0,
        0,
        0,
-       2
+       3
       ],
       [
        "REGISTER · OPEN / SEDANG / fase 1",
@@ -644,23 +432,7 @@
        0,
        0,
        0,
-       2
-      ],
-      [
-       "REGISTER · OPEN / SEDANG / fase 2",
-       0,
-       0,
-       0,
-       0,
-       1
-      ],
-      [
-       "REGISTER · SELESAI / PERLU_VERIFIKASI / fase 2",
-       0,
-       0,
-       0,
-       0,
-       1
+       5
       ],
       [
        "REGISTER · SELESAI / SEDANG / fase 1",
@@ -668,7 +440,7 @@
        0,
        0,
        0,
-       4
+       2
       ]
      ]
     },
@@ -688,7 +460,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 1757,
+     "terunggah": 0,
      "baris_indeks": 4565
     },
     "ssot_risiko": {
@@ -752,30 +524,10 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 103,
-     "baris_indeks": 103
+     "terunggah": 0,
+     "baris_indeks": 88
     },
-    "ssot_risiko": {
-     "berkas": "SSOT_G12_PNBP_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
-     "baris": [
-      [
-       "PENGUMPULAN DOKUMEN · keberadaan berkas di kamar dan INDEKS (fase 1)",
-       0,
-       5,
-       0,
-       0,
-       5
-      ],
-      [
-       "CAKUPAN & TENGGAT · dikerjakan di Fase 2 Validasi dan Perbaikan",
-       1,
-       3,
-       0,
-       4,
-       8
-      ]
-     ]
-    },
+    "ssot_risiko": null,
     "tenggat": "2026-11-27",
     "gap": {
      "TINGGI": 1,
@@ -792,8 +544,8 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 619,
-     "baris_indeks": 1850
+     "terunggah": 0,
+     "baris_indeks": 1545
     },
     "ssot_risiko": {
      "berkas": "SSOT_G13_BELANJA51_GAP-RISIKO_2026_SULUT-690893_v50.xlsx",
@@ -840,7 +592,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 178,
+     "terunggah": 0,
      "baris_indeks": 9
     },
     "ssot_risiko": {
@@ -896,8 +648,8 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 88,
-     "baris_indeks": 60
+     "terunggah": 0,
+     "baris_indeks": 28
     },
     "ssot_risiko": null,
     "tenggat": "2026-11-27",
@@ -930,10 +682,10 @@
     "PERLU_VERIFIKASI": 48
    },
    "dokumen": {
-    "terunggah": 5210,
-    "kamar_berisi": 15,
+    "terunggah": 0,
+    "kamar_berisi": 0,
     "total_kategori": 15,
-    "dibaca_dari_drive": true
+    "dibaca_dari_drive": false
    }
   },
   "kesiapan": {
@@ -1220,13 +972,13 @@
   "jalur": {
    "butir": 37,
    "tahap": {
-    "diminta": 7,
-    "kerja": 3,
+    "diminta": 10,
+    "kerja": 0,
     "periksa": 0,
     "bpk": 27
    },
    "tinggi": 5,
-   "dibaca": true
+   "dibaca": false
   },
   "permindok": {
    "butir": 36,
