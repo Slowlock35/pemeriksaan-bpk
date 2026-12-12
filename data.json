@@ -1,10 +1,10 @@
 {
  "bentuk": 10,
- "revision": 13824,
+ "revision": 13835,
  "data": {
   "hari": "Minggu",
   "tanggal": "13-12-2026",
-  "jam": "03.43"
+  "jam": "03.57"
  },
  "basis": {
   "kategori": [
@@ -1088,7 +1088,7 @@
      "keluaran": "PIC, PJ, user, pelaksana dan pengganti siap dihubungi.",
      "fakta": {
       "butir_ber_pj": {
-       "n": 28,
+       "n": 36,
        "total": 36
       }
      }
@@ -1221,19 +1221,19 @@
    "butir": 37,
    "tahap": {
     "diminta": 1,
-    "kerja": 3,
+    "kerja": 2,
     "periksa": 0,
-    "bpk": 33
+    "bpk": 34
    },
    "tinggi": 6,
    "dibaca": true
   },
   "permindok": {
    "butir": 36,
-   "dengan_dokumen": 32,
-   "berkas": 796,
-   "belum_diputuskan": 8,
-   "progres_rata": 79
+   "dengan_dokumen": 33,
+   "berkas": 818,
+   "belum_diputuskan": 0,
+   "progres_rata": 81
   },
   "gap": {
    "total": {
