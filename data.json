@@ -1,10 +1,10 @@
 {
  "bentuk": 10,
- "revision": 13854,
+ "revision": 13858,
  "data": {
   "hari": "Minggu",
   "tanggal": "13-12-2026",
-  "jam": "05.06"
+  "jam": "05.21"
  },
  "basis": {
   "kategori": [
@@ -280,8 +280,8 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 211,
-     "baris_indeks": 13
+     "terunggah": 217,
+     "baris_indeks": 16
     },
     "ssot_risiko": {
      "berkas": "SSOT_G05_BACKUP-SIMLAB-QUVERA_GAP-RISIKO_2026_SULUT-690893_v1.xlsx",
@@ -930,7 +930,7 @@
     "PERLU_VERIFIKASI": 48
    },
    "dokumen": {
-    "terunggah": 5286,
+    "terunggah": 5292,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
