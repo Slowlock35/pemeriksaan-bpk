@@ -1,10 +1,10 @@
 {
  "bentuk": 10,
- "revision": 13430,
+ "revision": 13433,
  "data": {
   "hari": "Sabtu",
   "tanggal": "12-12-2026",
-  "jam": "16.20"
+  "jam": "16.24"
  },
  "basis": {
   "kategori": [
@@ -1220,8 +1220,8 @@
   "jalur": {
    "butir": 37,
    "tahap": {
-    "diminta": 6,
-    "kerja": 1,
+    "diminta": 5,
+    "kerja": 2,
     "periksa": 3,
     "bpk": 27
    },
