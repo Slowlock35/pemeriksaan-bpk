@@ -1,7 +1,7 @@
 /* Kesiapan pemeriksaan langsung — bagian di awal tab Ringkasan (bukan tab baru). Kata pemilik 11 Desember 2026 pukul 06.56:26
  * butir (4): "update halaman HTML page"; brief KOORD 1 LAJUR-MONITORING-PAGE-20261211-01.
- * Model terbuka (data.json -> modul.kesiapan): rentang pemeriksaan langsung dari kalender register dengan label kejujuran,
- * checklist 16 indikator, tujuh dimensi dengan hitungan fakta, dua belas peran (terpetakan atau belum), jumlah hal yang belum siap.
+ * Model terbuka (data.json -> modul.kesiapan): rentang kunjungan pemeriksa dari entri resmi BPK pada kalender register dengan label
+ * kejujuran, checklist 16 indikator, tujuh dimensi dengan hitungan fakta, dua belas peran (terpetakan atau belum), jumlah hal yang belum siap.
  * Model terkunci (locked.bin -> modul.kesiapan): nama orang per peran, butir yang belum lolos tiga gerbang, ringkasan gap tinggi.
  * Tanpa persen; tidak ada cara mengubah status dari halaman; warna bukan satu-satunya penanda. */
 var HARI = ["Minggu", "Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu"];
@@ -15,9 +15,10 @@ function tanggalDenganHari(iso) {
   return HARI[new Date(iso + "T12:00:00").getDay()] + ", " + Halaman.tgl(iso);
 }
 
-/* "Senin, 14 Des 2026 sampai Sabtu, 19 Des 2026" - dibaca dari kalender register, bukan teks tetap */
+/* "<Hari>, <tanggal> sampai <Hari>, <tanggal>" - tanggal dibaca dari entri resmi BPK pada kalender register (Model m_kesiapan.rentang),
+   bukan teks tetap. Tanpa entri resmi = belum ada jadwal resmi: rencana internal tidak ditayangkan (bukan berarti belum dikerjakan). */
 function rentangTeks(u) {
-  if (!u.ada) return "Rentang pemeriksaan langsung belum tercatat pada kalender register.";
+  if (!u.ada) return "Belum ada jadwal resmi: pemeriksaan langsung dari BPK belum tercatat pada kalender register.";
   return tanggalDenganHari(u.mulai) + (u.sampai ? " sampai " + tanggalDenganHari(u.sampai) : "");
 }
 

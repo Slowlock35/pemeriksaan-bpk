@@ -1,10 +1,10 @@
 {
  "bentuk": 10,
- "revision": 14191,
+ "revision": 14192,
  "data": {
   "hari": "Senin",
   "tanggal": "14-12-2026",
-  "jam": "13.00"
+  "jam": "13.04"
  },
  "basis": {
   "kategori": [
@@ -939,9 +939,9 @@
   "kesiapan": {
    "pemeriksaan": {
     "ada": true,
-    "mulai": "2026-12-14",
+    "mulai": "2026-12-13",
     "sampai": "2026-12-18",
-    "resmi": false
+    "resmi": true
    },
    "checklist": {
     "terpasang": true,
@@ -1231,7 +1231,7 @@
   "permindok": {
    "butir": 36,
    "dengan_dokumen": 33,
-   "berkas": 869,
+   "berkas": 839,
    "belum_diputuskan": 0,
    "progres_rata": 81
   },

@@ -12,8 +12,9 @@ Halaman.daftar({
     var daftarFase = (H.keadaan.linimasa || {}).fase || [];
     daftarFase.forEach(function (f) { ol.appendChild(H.kartuFase(f, true)); });
     p.appendChild(ol);
-    /* aturan fase yang sedang berjalan — teks dari kalender register, bukan teks tetap halaman */
-    var aturan = H.aturanFase(daftarFase.filter(function (f) { return f.status === "berjalan"; })[0]);
+    /* aturan fase yang sedang berjalan — teks dari kalender register, bukan teks tetap halaman. Beberapa fase boleh berjalan bersamaan
+       (entri kalender ACTIVE): yang ditampilkan fase berjalan bernomor terbesar, sama dengan "Fase saat ini" di Ringkasan (daftar urut nomor) */
+    var aturan = H.aturanFase(daftarFase.filter(function (f) { return f.status === "berjalan"; }).slice(-1)[0]);
     if (aturan) p.appendChild(aturan);
 
     p.appendChild(H.judul("Kemajuan per kategori", "dasbor"));
