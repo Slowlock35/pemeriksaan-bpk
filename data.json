@@ -1,10 +1,10 @@
 {
  "bentuk": 10,
- "revision": 14186,
+ "revision": 14191,
  "data": {
   "hari": "Senin",
   "tanggal": "14-12-2026",
-  "jam": "12.54"
+  "jam": "13.00"
  },
  "basis": {
   "kategori": [
@@ -792,7 +792,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 635,
+     "terunggah": 636,
      "baris_indeks": 1975
     },
     "ssot_risiko": {
@@ -930,7 +930,7 @@
     "PERLU_VERIFIKASI": 48
    },
    "dokumen": {
-    "terunggah": 5353,
+    "terunggah": 5354,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
