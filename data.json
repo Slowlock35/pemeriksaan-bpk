@@ -1,10 +1,10 @@
 {
  "bentuk": 10,
- "revision": 14223,
+ "revision": 14228,
  "data": {
   "hari": "Senin",
   "tanggal": "14-12-2026",
-  "jam": "13.53"
+  "jam": "14.01"
  },
  "basis": {
   "kategori": [
@@ -1078,7 +1078,7 @@
        "total": 36
       },
       "bukti_terverifikasi": {
-       "n": 2215,
+       "n": 2216,
        "total": 3630
       }
      }
