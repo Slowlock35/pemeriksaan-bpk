@@ -1,10 +1,10 @@
 {
  "bentuk": 10,
- "revision": 14383,
+ "revision": 14386,
  "data": {
   "hari": "Kamis",
   "tanggal": "17-12-2026",
-  "jam": "21.44"
+  "jam": "22.01"
  },
  "basis": {
   "kategori": [
@@ -372,7 +372,7 @@
     "penyampaian": "UNKNOWN",
     "penilaian": "NOT_ASSESSED_BY_BPK",
     "dokumen": {
-     "terunggah": 245,
+     "terunggah": 223,
      "baris_indeks": 207
     },
     "ssot_risiko": {
@@ -913,16 +913,20 @@
  "modul": {
   "ringkasan": {
    "fase_aktif": {
-    "no": 4,
-    "nama": "Pemeriksaan dan klarifikasi",
-    "uraian": "BPK menelaah dokumen dan meminta klarifikasi; dokumen lain yang belum tercantum pada surat akan diminta kemudian",
-    "ket": "Dasar resmi: pemeriksaan interim laporan keuangan TA 2026 berlangsung 25 hari sejak 30 November 2026; pertemuan pembuka (soft entry) Rabu, 2 Desember 2026 pukul 10:00 WIB di Kantor Pusat, dihadiri Kasubbag TU dan PPK.",
-    "mulai": "2026-11-30",
+    "no": 5,
+    "nama": "Tanggapan",
+    "uraian": "draf tanggapan atas temuan, paket, penyampaian",
+    "ket": "Arah pemilik 17 Desember 2026 pukul 21.45 (ejaan diperbaiki): tahap selanjutnya ialah lanjutan sisi audit TA 2026 - dokumen dan bukti dilengkapi sampai pertanggungjawaban tahun ini selesai, kesimpulan tindak lanjut disusun per butir atas catatan hasil pemeriksaan - dan persiapan 2027; halaman pengendalian diperbarui menurut tahapan yang berlaku dan tetap dinamis. Tanggal mulai = tanggal kata pemilik. Rincian pada entri agenda 134.",
+    "mulai": "2026-12-17",
     "selesai": null,
     "status": "berjalan",
     "ket_waktu": null
    },
-   "tenggat_berikut": {},
+   "tenggat_berikut": {
+    "tanggal": "2026-12-17",
+    "hari": 0,
+    "label": "Mulai Tanggapan"
+   },
    "gap": {
     "TINGGI": 27,
     "SEDANG": 133,
@@ -930,7 +934,7 @@
     "PERLU_VERIFIKASI": 48
    },
    "dokumen": {
-    "terunggah": 5380,
+    "terunggah": 5358,
     "kamar_berisi": 15,
     "total_kategori": 15,
     "dibaca_dari_drive": true
@@ -1342,7 +1346,7 @@
      "RENDAH": 0,
      "PERLU_VERIFIKASI": 0
     },
-    "fase": 5
+    "fase": 6
    }
   },
   "unggah": {},

@@ -1,6 +1,6 @@
 {
  "bentuk": 10,
- "revision": 14383,
+ "revision": 14386,
  "fase": [
   {
    "no": 1,
@@ -39,17 +39,17 @@
    "ket": "Dasar resmi: pemeriksaan interim laporan keuangan TA 2026 berlangsung 25 hari sejak 30 November 2026; pertemuan pembuka (soft entry) Rabu, 2 Desember 2026 pukul 10:00 WIB di Kantor Pusat, dihadiri Kasubbag TU dan PPK.",
    "mulai": "2026-11-30",
    "selesai": null,
-   "status": "berjalan",
+   "status": "selesai",
    "ket_waktu": null
   },
   {
    "no": 5,
    "nama": "Tanggapan",
    "uraian": "draf tanggapan atas temuan, paket, penyampaian",
-   "ket": null,
-   "mulai": null,
+   "ket": "Arah pemilik 17 Desember 2026 pukul 21.45 (ejaan diperbaiki): tahap selanjutnya ialah lanjutan sisi audit TA 2026 - dokumen dan bukti dilengkapi sampai pertanggungjawaban tahun ini selesai, kesimpulan tindak lanjut disusun per butir atas catatan hasil pemeriksaan - dan persiapan 2027; halaman pengendalian diperbarui menurut tahapan yang berlaku dan tetap dinamis. Tanggal mulai = tanggal kata pemilik. Rincian pada entri agenda 134.",
+   "mulai": "2026-12-17",
    "selesai": null,
-   "status": "belum_dijadwalkan",
+   "status": "berjalan",
    "ket_waktu": null
   },
   {
