@@ -1,10 +1,10 @@
 {
  "bentuk": 10,
- "revision": 14387,
+ "revision": 14393,
  "data": {
-  "hari": "Kamis",
-  "tanggal": "17-12-2026",
-  "jam": "22.16"
+  "hari": "Jumat",
+  "tanggal": "18-12-2026",
+  "jam": "00.36"
  },
  "basis": {
   "kategori": [
@@ -922,11 +922,7 @@
     "status": "berjalan",
     "ket_waktu": null
    },
-   "tenggat_berikut": {
-    "tanggal": "2026-12-17",
-    "hari": 0,
-    "label": "Mulai Tanggapan"
-   },
+   "tenggat_berikut": {},
    "gap": {
     "TINGGI": 27,
     "SEDANG": 133,
